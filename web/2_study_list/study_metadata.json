@@ -1,0 +1,127 @@
+{
+  "created_utc": "2026-12-09T05:05:13Z",
+  "script": "select_study.py",
+  "script_sha256": "66b74d42ad159f1d7aeedc37cd3059fcfa925adda68b7adbac5d66b47932536c",
+  "random_seed": 20261209,
+  "target_critical_organisations": 2000,
+  "government_minimum": 700,
+  "max_subdomains_per_organisation": 2,
+  "education_quota": {
+    "university": 300,
+    "school": 150,
+    "pesantren": 50
+  },
+  "office_labels": {
+    "health": [
+      "dinkes",
+      "dinaskesehatan",
+      "kesehatan",
+      "rsud",
+      "rsu",
+      "rsj",
+      "rsia",
+      "rskd",
+      "puskesmas",
+      "labkesda"
+    ],
+    "food": [
+      "distan",
+      "dispertan",
+      "pertanian",
+      "dinaspangan",
+      "dispangan",
+      "dishanpan",
+      "ketahananpangan",
+      "dkpp",
+      "dtph",
+      "dtphp",
+      "distanbun",
+      "disbun",
+      "disnak",
+      "peternakan",
+      "perkebunan"
+    ],
+    "transportation": [
+      "dishub",
+      "perhubungan"
+    ],
+    "energy": [
+      "desdm",
+      "dinasesdm",
+      "esdm"
+    ],
+    "ict": [
+      "diskominfo",
+      "kominfo",
+      "dkominfo",
+      "diskominfotik",
+      "diskominfosantik",
+      "kominfotik"
+    ]
+  },
+  "candidate_file": "domains_candidates_20261209_050513.csv",
+  "candidate_sha256": "61a486ba3b9ab64159c91f6be1827830139b6d71f81a7cdf4bd548b510139a79",
+  "plan": {
+    "government": {
+      "available": 956,
+      "selected": 700
+    },
+    "finance": {
+      "available": 354,
+      "selected": 352
+    },
+    "energy": {
+      "available": 159,
+      "selected": 159
+    },
+    "transportation": {
+      "available": 139,
+      "selected": 139
+    },
+    "health": {
+      "available": 374,
+      "selected": 370
+    },
+    "ict": {
+      "available": 271,
+      "selected": 266
+    },
+    "food": {
+      "available": 103,
+      "selected": 103
+    },
+    "defense": {
+      "available": 32,
+      "selected": 32
+    },
+    "education university": {
+      "available": 837,
+      "selected": 300,
+      "quota": 300,
+      "quota_after_reallocation": 300
+    },
+    "education school": {
+      "available": 159,
+      "selected": 150,
+      "quota": 150,
+      "quota_after_reallocation": 150
+    },
+    "education pesantren": {
+      "available": 452,
+      "selected": 50,
+      "quota": 50,
+      "quota_after_reallocation": 50
+    }
+  },
+  "hosts_selected": 3417,
+  "subdomains": {
+    "different server": 787,
+    "same server or unknown": 9
+  },
+  "dropped": {
+    "excluded (never scanned)": 9,
+    "organisation unclassified (out of scope)": 2939,
+    "organisation without a resolving host": 18
+  },
+  "study_domains_sha256": "f0321464b002391afa87d3d6c437a62015cb6b8231adbbd6205b270df3d9d814"
+}

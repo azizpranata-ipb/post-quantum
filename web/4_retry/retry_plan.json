@@ -1,0 +1,14 @@
+{
+  "purpose": "one-time retry of problem rows of the main scan",
+  "main_results_sha256": "7e1faaf1cd775701b381180953737428540e24d15efb4b982d84e9edfe454e12",
+  "study_domains_sha256": "f0321464b002391afa87d3d6c437a62015cb6b8231adbbd6205b270df3d9d814",
+  "rows_selected": 124,
+  "by_reason": {
+    "status tls_fail": 29,
+    "status tcp_fail": 22,
+    "status timeout": 68,
+    "status dns_fail": 1,
+    "probe disagreement": 4
+  },
+  "pqscan_exe_sha256": "ab745319a02d27534aa9610c46a9effb867432c84d8a3fb48f1570ecd948c94d"
+}

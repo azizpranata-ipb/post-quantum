@@ -1,0 +1,8 @@
+# Packet captures never leave the researcher's machine (ethics rule)
+*.pcap
+*.pcapng
+*.cap
+app/app_captures/
+# Local runtime files
+pqscan_log.txt.bak
+*.tmp

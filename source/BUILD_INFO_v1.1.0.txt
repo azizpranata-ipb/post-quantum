@@ -1,0 +1,10 @@
+pqscan.exe v1.1.0 SHA256 1931f5d3622447cda097d5bfbd93fb411053acd6a1605b0595c09ee307a60201
+source zip SHA256 e90c76bbaa54bb8976fafb0ac292e046a970ac5e19a2804fec38518695a72fe9 (50 files)
+built with: go version go1.27.4 windows/amd64
+build: CGO_ENABLED=0 GOOS=windows GOARCH=amd64 go build -trimpath -ldflags="-s -w" -o pqscan.exe ./cmd/pqscan
+tests: go test ./... all pass on 2026-12-09, including the pilot capture check (PQSCAN_PILOT_PCAP set): 22/22 PASS
+website results.csv header unchanged from v1.0.5 (internal/scan/header_compat_test.go)
+v1.0.5 remains the version used for the website study (dist/, 01_tool/).
+pilot capture (NOT archived, stays on the researcher's machine per the addendum ethics rule):
+  transportasi_kai-access_2026-12-09.pcap SHA256 279ebfc972cd2cf1f29ea4fe236687f799669ae4875b847a80dbcaf6bc9d749c
+  original PCAPdroid name: PCAPdroid_09_Dec_01_11_03.pcap

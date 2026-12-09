@@ -1,0 +1,135 @@
+pqscan 1.1.0  -  post-quantum TLS readiness scanner (go1.27.4)
+Working folder: D:\burp\PQ-research\apps_study
+
+==============================================
+  1) Discover domains  -> builds domains.csv
+  2) Scan domains      -> reads domains.csv, writes results.csv
+  3) Self test         -> checks the scanner against known hosts
+  --- mobile app API hosts (separate outputs: app_*.csv) ---
+  4) Analyse app captures -> reads app_captures\*.pcap, writes app_*.csv
+  5) Scan app hosts       -> probes the hosts seen in the captures
+  6) Exit
+==============================================
+Type a number and press Enter: 
+Self test: scans public reference hosts (Cloudflare, Google, badssl.com) with the
+same code as a real scan and compares each value with what is expected.
+
+[1/12] Cloudflare: hybrid PQ negotiated  (cloudflare.com:443)
+   PASS status               expected ok                     actual ok
+   PASS tls_version_A        expected TLS1.3                 actual TLS1.3
+   PASS kex_group_A          expected X25519MLKEM768         actual X25519MLKEM768
+   PASS pq_kex_A             expected yes                    actual yes
+   PASS pq_supported_B       expected yes                    actual yes
+   PASS cert_verify_ok       expected yes                    actual yes
+   PASS cdn_provider         expected Cloudflare             actual Cloudflare
+
+[2/12] Google: hybrid PQ negotiated  (www.google.com:443)
+   PASS status               expected ok                     actual ok
+   PASS tls_version_A        expected TLS1.3                 actual TLS1.3
+   PASS kex_group_A          expected X25519MLKEM768         actual X25519MLKEM768
+   PASS pq_kex_A             expected yes                    actual yes
+   PASS pq_supported_B       expected yes                    actual yes
+   PASS cert_verify_ok       expected yes                    actual yes
+
+[3/12] Cloudflare PQ research host  (pq.cloudflareresearch.com:443)
+   PASS status               expected ok                     actual ok
+   PASS pq_kex_A             expected yes                    actual yes
+   PASS pq_supported_B       expected yes                    actual yes
+   PASS cert_verify_ok       expected yes                    actual yes
+
+[4/12] TLS 1.2-only server: no PQ possible  (tls-v1-2.badssl.com:1012)
+   PASS status               expected ok                     actual ok
+   PASS tls_version_A        expected TLS1.2                 actual TLS1.2
+   PASS pq_kex_A             expected no                     actual no
+   PASS pq_supported_B       expected no                     actual no
+        error_B: tls_fail: server alert: handshake failure
+
+[5/12] Expired certificate still scanned  (expired.badssl.com:443)
+   PASS status               expected ok                     actual ok
+   PASS cert_verify_ok       expected no                     actual no
+   PASS cert_verify_error    expected contains "expired"     actual expired: leaf expired 2015-04-12
+        error_B: tls_fail: server alert: handshake failure
+
+[6/12] Wrong host name detected  (wrong.host.badssl.com:443)
+   PASS status               expected ok                     actual ok
+   PASS cert_verify_ok       expected no                     actual no
+   PASS cert_verify_error    expected contains "hostname_mismatch" actual hostname_mismatch: certificate is valid for *.badssl.com, badssl.com
+        error_B: tls_fail: connection reset during handshake
+
+[7/12] Self-signed certificate detected  (self-signed.badssl.com:443)
+   PASS status               expected ok                     actual ok
+   PASS cert_verify_ok       expected no                     actual no
+   PASS cert_verify_error    expected contains "self_signed" actual self_signed
+        error_B: tls_fail: server alert: handshake failure
+
+[8/12] Untrusted root detected  (untrusted-root.badssl.com:443)
+   PASS status               expected ok                     actual ok
+   PASS cert_verify_ok       expected no                     actual no
+   PASS cert_verify_error    expected contains "unknown_authority" actual unknown_authority: chain does not lead to a Mozilla-trusted root
+        error_B: tls_fail: connection reset during handshake
+
+[9/12] Incomplete chain detected  (incomplete-chain.badssl.com:443)
+   PASS status               expected ok                     actual ok
+   PASS cert_verify_ok       expected no                     actual no
+   PASS cert_verify_error    expected contains "incomplete chain" actual unknown_authority: server sent no intermediate certificate (incomplete chain; browsers may...
+        error_B: tls_fail: connection reset during handshake
+
+[10/12] RSA-2048 key reported  (rsa2048.badssl.com:443)
+   FAIL status               expected ok                     actual tls_fail
+   FAIL cert_key_type        expected RSA                    actual 
+   FAIL cert_key_size        expected 2048                   actual 
+        error_detail: probe A: connection reset during handshake
+        error_B: tls_fail: connection reset during handshake
+
+[11/12] ECDSA P-256 key reported  (ecc256.badssl.com:443)
+   FAIL status               expected ok                     actual tls_fail
+   FAIL cert_key_type        expected ECDSA                  actual 
+   FAIL cert_key_size        expected P-256                  actual 
+        error_detail: probe A: connection reset during handshake
+        error_B: tls_fail: server alert: handshake failure
+
+[12/12] RSA key exchange (no ECDHE) reported  (static-rsa.badssl.com:443)
+   PASS status               expected ok                     actual ok
+   PASS tls_version_A        expected TLS1.2                 actual TLS1.2
+   PASS kex_group_A          expected RSA-kex                actual RSA-kex
+   PASS pq_kex_A             expected no                     actual no
+   PASS pq_supported_B       expected no                     actual no
+        error_B: tls_fail: connection reset during handshake
+
+App capture pilot check (transportasi_kai-access_2026-12-09.pcap):
+  PASS  TLS connections with ServerHello                        expected 16                       got 16
+  PASS  every ClientHello offers exactly X25519 P-256 P-384     expected yes                      got yes
+  PASS  every ClientHello key_share is X25519 only              expected yes                      got yes
+  PASS  client_offered_pq = no for all                          expected yes                      got yes
+  PASS  every connection TLS 1.3 with X25519                    expected yes                      got yes
+  PASS  observed_pq = no for all                                expected yes                      got yes
+  PASS  SNI api.kai.id (first_party)                            expected present, first_party     got present, first_party
+  PASS  SNI midsvc-rts40.kai.id (first_party)                   expected present, first_party     got present, first_party
+  PASS  SNI midsvcext-rts40.kai.id (first_party)                expected present, first_party     got present, first_party
+  PASS  SNI memsvcs-rts40.kai.id (first_party)                  expected present, first_party     got present, first_party
+  PASS  SNI emailnotif.kai.id (first_party)                     expected present, first_party     got present, first_party
+  PASS  SNI id.ironskyapi.seciron.com (third_party)             expected present, third_party     got present, third_party
+  PASS  SNI sdk-06.moengage.com (third_party)                   expected present, third_party     got present, third_party
+  PASS  SNI firebaselogging-pa.googleapis.com (third_party)     expected present, third_party     got present, third_party
+  PASS  SNI firebaseremoteconfig.googleapis.com (third_party)   expected present, third_party     got present, third_party
+  PASS  dns_only shopee.sg                                      expected queried, no connection   got queried, no connection
+  PASS  dns_only tokopedia.com                                  expected queried, no connection   got queried, no connection
+  PASS  dns_only lazada.com                                     expected queried, no connection   got queried, no connection
+  PASS  dns_only www.bbc.com                                    expected queried, no connection   got queried, no connection
+  PASS  dns_only www.netflix.com                                expected queried, no connection   got queried, no connection
+  PASS  dns_only kompas.com                                     expected queried, no connection   got queried, no connection
+  PASS  no QUIC traffic                                         expected none                     got none
+
+Self test: 2 of 12 checks did not match. Reference hosts sometimes change; see README 'Self test'.
+
+Press Enter to return to the menu...
+==============================================
+  1) Discover domains  -> builds domains.csv
+  2) Scan domains      -> reads domains.csv, writes results.csv
+  3) Self test         -> checks the scanner against known hosts
+  --- mobile app API hosts (separate outputs: app_*.csv) ---
+  4) Analyse app captures -> reads app_captures\*.pcap, writes app_*.csv
+  5) Scan app hosts       -> probes the hosts seen in the captures
+  6) Exit
+==============================================
+Type a number and press Enter: 

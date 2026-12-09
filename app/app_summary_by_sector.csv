@@ -1,0 +1,8 @@
+﻿sector,apps,paired_websites_pq_supported_B,apps_offering_pq_to_first_party,apps_with_gap_server_ready_app_classical,first_party_hosts,first_party_hosts_pq_capable_B,first_party_hosts_observed_pq,first_party_connections,first_party_connections_pq,third_party_hosts_scanned,third_party_hosts_pq_capable_B,third_party_hosts_observed_pq,tls_connections_captured
+government,3,3,0,3,5,5,0,29,0,22,20,0,132
+health,2,2,1,0,2,1,1,61,25,9,7,0,77
+finance,2,2,0,1,4,2,0,7,0,20,17,0,38
+transportation,3,3,0,3,34,13,0,98,0,32,29,1,151
+energy,1,0,1,0,3,1,1,15,6,9,9,4,29
+ict,1,1,0,1,4,3,0,11,0,20,16,0,50
+total,12,11,2,8,52,25,2,221,31,112,98,5,477

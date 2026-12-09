@@ -1,0 +1,13 @@
+﻿domain,sector,sub_sector,organization,source
+kemkes.go.id,health,ministry,Kementerian Kesehatan,sector ministry (by function)
+satusehat.kemkes.go.id,health,national health platform,SatuSehat (Kemenkes),sector ministry (by function)
+bpjs-kesehatan.go.id,health,health insurance agency,BPJS Kesehatan,sector ministry (by function)
+esdm.go.id,energy,ministry,Kementerian Energi dan Sumber Daya Mineral,sector ministry (by function)
+kemenhub.go.id,transportation,ministry,Kementerian Perhubungan,sector ministry (by function)
+dephub.go.id,transportation,ministry (legacy domain),Kementerian Perhubungan,sector ministry (by function)
+pertanian.go.id,food,ministry,Kementerian Pertanian,sector ministry (by function)
+badanpangan.go.id,food,agency,Badan Pangan Nasional (Bapanas),sector ministry (by function)
+kemhan.go.id,defense,ministry,Kementerian Pertahanan,sector ministry (by function)
+komdigi.go.id,ict,ministry,Kementerian Komunikasi dan Digital,sector ministry (by function)
+ojk.go.id,finance,regulator,Otoritas Jasa Keuangan,sector ministry (by function)
+bi.go.id,finance,central bank,Bank Indonesia,sector ministry (by function)

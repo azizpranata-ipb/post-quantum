@@ -1,0 +1,125 @@
+﻿domain,sector,sub_sector,organization,source,tranco_rank,tag_method,needs_review,resolves,discovered_at
+djka.kemenhub.go.id,transportation,ministry/agency,Direktorat Jenderal Perkeretaapian,"seed:Kemenhub portal unit links, accessed 2026-12-09, https://kemenhub.go.id/",,seed,no,yes,2026-12-09T03:15:53Z
+disbunak.sumutprov.go.id,food,plantation,Dinas Perkebunan dan Peternakan Provinsi Sumatera Utara,seed:Kementan Daftar Alamat Kantor Lingkup Pertanian Pusat dan Daerah 2025 (Pusdatin Dec 2025) https://satudata.pertanian.go.id/assets/docs/publikasi/459a5c158056f9609999fb69a5488e02.pdf,,seed,no,yes,2026-12-09T03:15:53Z
+jasamarga.co.id,transportation,toll roads,,tranco,386892,keyword,yes,yes,2026-12-09T03:12:19Z
+ppid.pn-singkawang.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+jmn.net.id,ict,isp,PT SARANAINSAN MUDASELARAS (LIFEMEDIA),"tranco+seed:APJII Direktori Anggota Penyelenggara, reg no. 0115, accessed 2026-12-09, https://apjii.or.id/anggota/penyelengara (licence: ISP)",385027,seed,no,yes,2026-12-09T03:12:19Z
+iforte.co.id,ict,fixed/network operator,PT IFORTE GLOBAL INTERNET (MWIFO),"seed:APJII Direktori Anggota Penyelenggara, reg no. 0097, accessed 2026-12-09, https://apjii.or.id/anggota/penyelengara (licence: ISP)",,seed,no,yes,2026-12-09T03:15:53Z
+dprd.manggaraibaratkab.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+my-pertamina.id,energy,oil and gas,,tranco,426713,keyword,yes,yes,2026-12-09T03:12:19Z
+cic.net.id,ict,isp,PT CIPTA INFORMATIKA CEMERLANG,"tranco+seed:APJII Direktori Anggota Penyelenggara, reg no. 0280, accessed 2026-12-09, https://apjii.or.id/anggota/penyelengara (licence: ISP)",838144,seed,no,yes,2026-12-09T03:12:19Z
+antrian.rsud.ciamiskab.go.id,health,regional office,,ct,,suffix,yes,yes,2026-12-09T04:06:54Z
+pn-karawang.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+chubblife.co.id,finance,insurance,PT Chubb Life Insurance Indonesia,seed:OJK Direktori Asuransi Triwulan III 2025 (per September 2025) https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/asuransi/Pages/Direktori-Asuransi-Triwulan-III-2025.aspx,,seed,no,yes,2026-12-09T03:15:53Z
+office.fileset.pacitankab.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+esign.b4t.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+mx1.uptdkebudayaan.jabarprov.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+banknagari.co.id,finance,regional bank (BPD),PT BANK NAGARI,tranco+seed:OJK Daftar Alamat Kantor Pusat Bank Umum dan Syariah - Juni 2026 https://www.ojk.go.id/id/kanal/perbankan/data-dan-statistik/Pages/Daftar-Alamat-Kantor-Pusat-Bank-Umum-Dan-Syariah.aspx,436596,seed,no,yes,2026-12-09T03:12:19Z
+telkomsel.co.id,ict,mobile operator,PT TELEKOMUNIKASI SELULAR (TELKOMSEL),"tranco+seed:APJII Direktori Anggota Penyelenggara, reg no. 0139, accessed 2026-12-09, https://apjii.or.id/anggota/penyelengara (licence: ISP)",117533,seed,no,yes,2026-12-09T03:12:19Z
+sequisfinancial.com,finance,insurance,PT Asuransi Jiwa Sequis Financial,seed:OJK Direktori Asuransi Triwulan III 2025 (per September 2025) https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/asuransi/Pages/Direktori-Asuransi-Triwulan-III-2025.aspx,,seed,no,yes,2026-12-09T03:15:53Z
+pkm.sungaipinang.hulusungaiselatankab.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+singlurus.com,energy,coal mining,PT Singlurus Pratama,"seed:APBI-ICMA Our Member List (website field), accessed 2026-12-09, https://apbi-icma.org/member-all",,seed,no,yes,2026-12-09T03:15:53Z
+simleg.manggaraibaratkab.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+dashboard.rsudbangkinang.kamparkab.go.id,health,regional office,,ct,,suffix,yes,yes,2026-12-09T04:06:54Z
+gunungmaskab.go.id,government,,,tranco,543201,suffix,no,yes,2026-12-09T03:12:19Z
+puskesmaskaranganyar.purbalinggakab.go.id,health,regional office,,ct,,suffix,yes,yes,2026-12-09T04:06:54Z
+indodanafintech.id,finance,fintech lending,PT Artha Dana Teknologi,seed:OJK Perusahaan Fintech Lending Berizin per 14 Agustus 2026 (Direktori LPBBTI Agustus 2026) https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Direktori-LPBBTI-Agustus-2026.aspx,,seed,no,yes,2026-12-09T03:15:53Z
+mmbchosting.co.id,ict,hosting,,tranco,348894,keyword,yes,yes,2026-12-09T03:12:19Z
+mcu.rsjsambanglihum.kalselprov.go.id,health,provincial hospital,RSJ Sambang Lihum (Prov. Kalimantan Selatan),ct,,suffix,yes,yes,2026-12-09T04:06:54Z
+spmbsmanumht.jakarta.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+sirumahkita.padang.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+dinkes.banggaikab.go.id,health,regional office,,ct,,suffix,yes,yes,2026-12-09T04:06:54Z
+radio.banggaikep.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+matrixglobal.net.id,ict,isp,PT MATRIXNET GLOBAL INDONESIA,"tranco+seed:APJII Direktori Anggota Penyelenggara, reg no. 0340, accessed 2026-12-09, https://apjii.or.id/anggota/penyelengara (licence: ISP)",369219,seed,no,yes,2026-12-09T03:12:19Z
+try.tulungagung.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+pn-kasongan.go.id,government,,,added: main domain of organisation,,,,yes,
+www.baktikominfo.id,ict,ministry/agency,"Badan Aksesibilitas Telekomunikasi dan Informasi (BAKTI), Komdigi","seed:ITU WSIS Stocktaking 2024 entity website + Komdigi news citing pasti.baktikominfo.id, accessed 2026-12-09, https://itu.int/net4/wsis/stocktaking/Prizes/2024/Details/16424065798677652",,seed,no,yes,2026-12-09T03:15:53Z
+xl.net.id,ict,telecom,,tranco,95913,keyword,yes,yes,2026-12-09T03:12:19Z
+dinastph.sumutprov.go.id,food,food security office,"Dinas Ketahanan Pangan, Tanaman Pangan dan Hortikultura Provinsi Sumatera Utara",seed:Kementan Daftar Alamat Kantor Lingkup Pertanian Pusat dan Daerah 2025 (Pusdatin Dec 2025) https://satudata.pertanian.go.id/assets/docs/publikasi/459a5c158056f9609999fb69a5488e02.pdf,,seed,no,yes,2026-12-09T03:15:53Z
+araksa.com,finance,insurance,PT Asuransi Raksa Pratikara,seed:OJK Direktori Asuransi Triwulan III 2025 (per September 2025) https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/asuransi/Pages/Direktori-Asuransi-Triwulan-III-2025.aspx,,seed,no,yes,2026-12-09T03:15:53Z
+merantikab.go.id,government,,,tranco,625530,suffix,no,yes,2026-12-09T03:12:19Z
+snap.mempawahkab.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+wingsair.co.id,transportation,airline,PT Wings Abadi (Wings Air),"seed:DJPU Kemenhub AOC register (status VALID), domain from official contact email, site checked 2026-12-09, https://hubud.kemenhub.go.id/maskapai-organisasi/121-012",,seed,no,yes,2026-12-09T03:15:53Z
+sirihpinang.sasando.nttprov.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+kereta-api.co.id,transportation,rail,,tranco,997022,keyword,yes,yes,2026-12-09T03:12:19Z
+telkom.net.id,ict,telecom,,tranco,62879,keyword,yes,yes,2026-12-09T03:12:19Z
+sinergisemesta.com,ict,isp,PT SINERGI SEMESTA TELEMATIKA (SISETA),"seed:APJII Direktori Anggota Penyelenggara, reg no. 0305, accessed 2026-12-09, https://apjii.or.id/anggota/penyelengara (licence: ISP)",,seed,no,yes,2026-12-09T03:15:53Z
+supabase-inaportco.ina.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+phl.kehutanan.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+altius-indonesia.com,transportation,airline,PT Altius Bahari Indonesia,"seed:DJPU Kemenhub AOC register (status VALID), domain from official contact email, site checked 2026-12-09, https://hubud.kemenhub.go.id/maskapai-organisasi/135-063",,seed,no,yes,2026-12-09T03:15:53Z
+pdl.rotendaokab.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+guru.tanatidungkab.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+inaportco.ina.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+bssr.co.id,energy,coal mining,PT Antang Gunung Meratus (Baramulti Suksessarana group),"seed:APBI-ICMA Our Member List (website field), accessed 2026-12-09, https://apbi-icma.org/member-all",,seed,no,yes,2026-12-09T03:15:53Z
+min1kendal.sch.id,education,school (outside IIV scope),,tranco,639923,suffix,no,yes,2026-12-09T03:12:19Z
+mg.ombudsman.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+estakapital.co.id,finance,fintech lending,PT Esta Kapital Fintek,seed:OJK Perusahaan Fintech Lending Berizin per 14 Agustus 2026 (Direktori LPBBTI Agustus 2026) https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Direktori-LPBBTI-Agustus-2026.aspx,,seed,no,yes,2026-12-09T03:15:53Z
+api1.sistem.labkes.lampungprov.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+angkasapura2.co.id,transportation,airports,,tranco,616730,keyword,yes,yes,2026-12-09T03:12:19Z
+dpmptsp.landakkab.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+pelindosolusilogistik.co.id,transportation,logistics,PT Pelindo Solusi Logistik,"seed:Pelindo official site group links, accessed 2026-12-09, https://pelindo.co.id/ (redirects to pelindosinergilokaseva.co.id)",,seed,no,yes,2026-12-09T03:15:53Z
+pertagasniaga.pertamina.com,energy,gas distribution,PT Pertagas Niaga,"seed:Site company history/our business pages and AR 2020 hosted on domain, accessed 2026-12-09, https://pertagasniaga.pertamina.com/en/company_history",,seed,no,yes,2026-12-09T03:15:53Z
+alamjayapratama.com,energy,coal mining,PT Alam Jaya Bara Pratama,"seed:APBI-ICMA Our Member List (website field), accessed 2026-12-09, https://apbi-icma.org/member-all",,seed,no,yes,2026-12-09T03:15:53Z
+medialink.net.id,ict,isp,PT JAWA POS NATIONAL NETWORK MEDIALINK,"seed:APJII Direktori Anggota Penyelenggara, reg no. 0330, accessed 2026-12-09, https://apjii.or.id/anggota/penyelengara (licence: ISP)",,seed,no,yes,2026-12-09T03:15:53Z
+sequislife.com,finance,insurance,PT Asuransi Jiwa Sequis Life,seed:OJK Direktori Asuransi Triwulan III 2025 (per September 2025) https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/asuransi/Pages/Direktori-Asuransi-Triwulan-III-2025.aspx,,seed,no,yes,2026-12-09T03:15:53Z
+darirumah.ptun-mataram.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+univ-tridinanti.ac.id,education,higher education (outside IIV scope),,tranco,645053,suffix,no,yes,2026-12-09T03:12:19Z
+dispertantph.sumselprov.go.id,food,agriculture office,Dinas Pertanian Tanaman Pangan dan Hortikultura Provinsi Sumatera Selatan,seed:Kementan Daftar Alamat Kantor Lingkup Pertanian Pusat dan Daerah 2025 (Pusdatin Dec 2025) https://satudata.pertanian.go.id/assets/docs/publikasi/459a5c158056f9609999fb69a5488e02.pdf,,seed,no,yes,2026-12-09T03:15:53Z
+poltekkespalembang.ac.id,education,higher education (outside IIV scope),,tranco,666093,suffix,no,yes,2026-12-09T03:12:19Z
+lpmpjateng.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+layananppa.mahakamulukab.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+rskj.bengkuluprov.go.id,health,provincial hospital,RSKJ Soeprapto Provinsi Bengkulu,"seed:[probe+title] provincial subdomain located by probing, identity confirmed only by site's own title/body, 2026-12-09",,seed,no,yes,2026-12-09T03:15:53Z
+smart.pa-banyumas.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+transmedic.rsud-bagaswaras.klaten.go.id,health,regional office,,ct,,suffix,yes,yes,2026-12-09T04:06:54Z
+wireless-indonesia.co.id,ict,isp,PT WIRELESS INDONESIA (WIN),"seed:APJII Direktori Anggota Penyelenggara, reg no. 0096, accessed 2026-12-09, https://apjii.or.id/anggota/penyelengara (licence: ISP, NAP)",,seed,no,yes,2026-12-09T03:15:53Z
+cyber512.net.id,ict,isp,PT KOMUNIKA LIMA DUABELAS (CYBER512),"seed:APJII Direktori Anggota Penyelenggara, reg no. 0193, accessed 2026-12-09, https://apjii.or.id/anggota/penyelengara (licence: ISP)",,seed,no,yes,2026-12-09T03:15:53Z
+sdn2bentangan.klaten.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+pln-jawa-bali.co.id,energy,electricity,,tranco,899623,keyword,yes,yes,2026-12-09T03:12:19Z
+cloudhost.id,ict,cloud,,tranco,32263,keyword,yes,yes,2026-12-09T03:12:19Z
+bbt.co.id,ict,isp,PT BATAM BINTAN TELEKOMUNIKASI (BBT),"seed:APJII Direktori Anggota Penyelenggara, reg no. 0362, accessed 2026-12-09, https://apjii.or.id/anggota/penyelengara (licence: ISP)",,seed,no,yes,2026-12-09T03:15:53Z
+tphp2.restapi.kotawaringinbaratkab.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+asialinkcargo.co.id,transportation,airline,PT Asialink Airlines,"seed:DJPU Kemenhub AOC register (status VALID), domain from official contact email, site checked 2026-12-09, https://hubud.kemenhub.go.id/maskapai-organisasi/121-039",,seed,no,yes,2026-12-09T03:15:53Z
+dpkp.jogjaprov.go.id,food,food security office,Dinas Pertanian dan Ketahanan Pangan Daerah Istimewa Yogyakarta,seed:Office own site (accessed 2026-12-09) https://dpkp.jogjaprov.go.id/,,seed,no,yes,2026-12-09T03:15:53Z
+unismabekasi.ac.id,education,higher education (outside IIV scope),,tranco,566313,suffix,no,yes,2026-12-09T03:12:19Z
+bpsdm.dephub.go.id,transportation,ministry/agency,Badan Pengembangan SDM Perhubungan,"seed:Kemenhub portal unit links, accessed 2026-12-09, https://kemenhub.go.id/",,seed,no,yes,2026-12-09T03:15:53Z
+korsali.rsjsambanglihum.kalselprov.go.id,health,provincial hospital,RSJ Sambang Lihum (Prov. Kalimantan Selatan),ct,,suffix,yes,yes,2026-12-09T04:06:54Z
+presensi.rsudbangkinang.kamparkab.go.id,health,regional office,,ct,,suffix,yes,yes,2026-12-09T04:06:54Z
+starnet.net.id,ict,isp,PT CEMERLANG MULTIMEDIA (STARNET),"tranco+seed:APJII Direktori Anggota Penyelenggara, reg no. 0317, accessed 2026-12-09, https://apjii.or.id/anggota/penyelengara (licence: ISP, JTL)",119976,seed,no,yes,2026-12-09T03:12:19Z
+smartmedia.net.id,ict,isp,PT SMART MEDIA PRATAMA,"tranco+seed:APJII Direktori Anggota Penyelenggara, reg no. 0355, accessed 2026-12-09, https://apjii.or.id/anggota/penyelengara (licence: ISP)",962569,seed,no,yes,2026-12-09T03:12:19Z
+inova.net.id,ict,isp,PT INOVA DUAPULUH DUAPULUH (INOVANET),"seed:APJII Direktori Anggota Penyelenggara, reg no. 0092, accessed 2026-12-09, https://apjii.or.id/anggota/penyelengara (licence: ISP)",,seed,no,yes,2026-12-09T03:15:53Z
+mappikab.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+lionbizjet.com,transportation,airline,PT Angkasa Super Services (Lion Bizjet),"seed:DJPU Kemenhub AOC register (status VALID), domain from official contact email, site checked 2026-12-09, https://hubud.kemenhub.go.id/maskapai-organisasi/135-050",,seed,no,yes,2026-12-09T03:15:53Z
+dinkesprobolinggokab.id,health,health office,,tranco,769011,keyword,yes,yes,2026-12-09T03:12:19Z
+sman1gegesik.sch.id,education,school (outside IIV scope),,tranco,236088,suffix,no,yes,2026-12-09T03:12:19Z
+fiwa.sch.id,education,school (outside IIV scope),,tranco,775431,suffix,no,yes,2026-12-09T03:12:19Z
+iain-palangkaraya.ac.id,education,higher education (outside IIV scope),,tranco,468897,suffix,no,yes,2026-12-09T03:12:19Z
+bkpsdmd.meranginkab.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+s3-emis.kemenag.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+halal.go.id,government,,,tranco,211626,suffix,no,yes,2026-12-09T03:12:19Z
+bpn-api-smartgov.banggaikep.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+anekasignal.com,ict,isp,PT ANEKA SIGNAL,"seed:APJII Direktori Anggota Penyelenggara, reg no. 0347, accessed 2026-12-09, https://apjii.or.id/anggota/penyelengara (licence: ISP)",,seed,no,yes,2026-12-09T03:15:53Z
+arsip.simponi.sultraprov.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+smagasolohebat.sch.id,education,school (outside IIV scope),,tranco,854127,suffix,no,yes,2026-12-09T03:12:19Z
+distanhor.riau.go.id,food,food security office,"Dinas Pangan, Tanaman Pangan dan Hortikultura Provinsi Riau",seed:Office own site (accessed 2026-12-09) https://distanhor.riau.go.id/profil,,seed,no,yes,2026-12-09T03:15:53Z
+monev-pbj.ketapangkab.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+kantor.kejari-pekalongan.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+go-pay.co.id,finance,payment,,tranco,983733,keyword,yes,yes,2026-12-09T03:12:19Z
+pijar.com,finance,fintech lending,PT IKI Karunia Indonesia,seed:OJK Perusahaan Fintech Lending Berizin per 14 Agustus 2026 (Direktori LPBBTI Agustus 2026) https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Direktori-LPBBTI-Agustus-2026.aspx,,seed,no,yes,2026-12-09T03:15:53Z
+sesayaphilir.tanatidungkab.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+myrepublic.net.id,ict,isp,,tranco,75540,keyword,yes,yes,2026-12-09T03:12:19Z
+lps.go.id,finance,guarantee,Lembaga Penjamin Simpanan (LPS),"tranco+seed:Perpres 82/2022 finance-sector institution, domain confirmed on organization's own official website (accessed 2026-12-09)",536268,seed,no,yes,2026-12-09T03:12:19Z
+rsgm.pn-sidrap.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+monev-lpse.mamasakab.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+fpgins.co.id,finance,insurance,PT Asuransi FPG Indonesia,seed:OJK Direktori Asuransi Triwulan III 2025 (per September 2025) https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/asuransi/Pages/Direktori-Asuransi-Triwulan-III-2025.aspx,,seed,no,yes,2026-12-09T03:15:53Z
+pve.net.tebokab.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+arsip.go.id,government,,,tranco,23346,suffix,no,yes,2026-12-09T03:12:19Z
+keuangan.bantaengkab.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+pkm.seiraya.hulusungaiselatankab.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+e-sakip.serdangbedagaikab.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+simalungunkab.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+indotrans.net.id,ict,isp,PT INDOTRANS DATA,"tranco+seed:APJII Direktori Anggota Penyelenggara, reg no. 0304, accessed 2026-12-09, https://apjii.or.id/anggota/penyelengara (licence: ISP)",574735,seed,no,yes,2026-12-09T03:12:19Z
+data.butonkab.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+rdgairlines.com,transportation,airline,PT Tri-M.G. Intra Asia Airlines (RDG Airlines),"seed:DJPU Kemenhub AOC register (status VALID), domain from official contact email, site checked 2026-12-09, https://hubud.kemenhub.go.id/maskapai-organisasi/135-037",,seed,no,yes,2026-12-09T03:15:53Z
+antrean.rsud-torabelo.go.id,government,,,ct,,suffix,yes,yes,2026-12-09T04:06:54Z
+avikar.pn-karawang.go.id,government,,,ct,,suffix,no,yes,2026-12-09T04:06:54Z
+simpus.dinkes.semarangkota.go.id,health,regional office,,ct,,suffix,yes,yes,2026-12-09T04:06:54Z

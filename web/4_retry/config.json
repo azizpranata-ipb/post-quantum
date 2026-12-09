@@ -1,0 +1,1432 @@
+{
+  "_comment": "Edit values with Notepad, keep the quotes and commas. Delete this file to restore defaults. See README.md section 'Editing config.json'.",
+  "vantage_note": "Jakarta, Indonesia; ISP PT Telio Inti Nusa (AS138828), public IP redacted; office network over Wi-Fi; local router DNS forwarding to 202.152.5.36 (PT Aplikanusa Lintasarta, AS4800, filtering resolver)",
+  "concurrency": 10,
+  "delay_between_connections_ms": 200,
+  "tcp_timeout_sec": 5,
+  "tls_timeout_sec": 10,
+  "dns_timeout_sec": 5,
+  "retries_on_timeout": 1,
+  "try_www_fallback": true,
+  "max_ips_per_host": 2,
+  "port": 443,
+  "random_seed": 0,
+  "dns_servers": [],
+  "exclude_suffixes": [
+    "mil.id"
+  ],
+  "exclude_domains": [
+    "bin.go.id",
+    "lemsaneg.go.id"
+  ],
+  "exclude_label_keywords": [
+    "intelijen",
+    "intelkam",
+    "baintelkam",
+    "jamintel",
+    "bais",
+    "lemsaneg"
+  ],
+  "csv_delimiter": ",",
+  "suffix_rules": [
+    {
+      "suffix": "go.id",
+      "sector": "government",
+      "sub_sector": ""
+    },
+    {
+      "suffix": "ac.id",
+      "sector": "education",
+      "sub_sector": "higher education (outside IIV scope)"
+    },
+    {
+      "suffix": "sch.id",
+      "sector": "education",
+      "sub_sector": "school (outside IIV scope)"
+    },
+    {
+      "suffix": "ponpes.id",
+      "sector": "education",
+      "sub_sector": "pesantren (outside IIV scope)"
+    },
+    {
+      "suffix": "mil.id",
+      "sector": "defense",
+      "sub_sector": ""
+    }
+  ],
+  "keyword_hints": [
+    {
+      "keyword": "bulog",
+      "sector": "food",
+      "sub_sector": "logistics",
+      "match": "token"
+    },
+    {
+      "keyword": "idfood",
+      "sector": "food",
+      "sub_sector": "",
+      "match": "token"
+    },
+    {
+      "keyword": "pangan",
+      "sector": "food",
+      "sub_sector": "",
+      "match": "contains"
+    },
+    {
+      "keyword": "pertanian",
+      "sector": "food",
+      "sub_sector": "agriculture",
+      "match": "contains"
+    },
+    {
+      "keyword": "pupuk",
+      "sector": "food",
+      "sub_sector": "fertilizer",
+      "match": "prefix"
+    },
+    {
+      "keyword": "perikanan",
+      "sector": "food",
+      "sub_sector": "fisheries",
+      "match": "contains"
+    },
+    {
+      "keyword": "peternakan",
+      "sector": "food",
+      "sub_sector": "livestock",
+      "match": "contains"
+    },
+    {
+      "keyword": "agri",
+      "sector": "food",
+      "sub_sector": "agriculture",
+      "match": "contains"
+    },
+    {
+      "keyword": "agro",
+      "sector": "food",
+      "sub_sector": "agriculture",
+      "match": "prefix"
+    },
+    {
+      "keyword": "rni",
+      "sector": "food",
+      "sub_sector": "",
+      "match": "token"
+    },
+    {
+      "keyword": "ptpn",
+      "sector": "food",
+      "sub_sector": "plantations",
+      "match": "prefix"
+    },
+    {
+      "keyword": "berdikari",
+      "sector": "food",
+      "sub_sector": "",
+      "match": "token"
+    },
+    {
+      "keyword": "kkp",
+      "sector": "food",
+      "sub_sector": "fisheries ministry",
+      "match": "token"
+    },
+    {
+      "keyword": "bank",
+      "sector": "finance",
+      "sub_sector": "banking",
+      "match": "prefix"
+    },
+    {
+      "keyword": "bpr",
+      "sector": "finance",
+      "sub_sector": "rural bank",
+      "match": "prefix"
+    },
+    {
+      "keyword": "bpd",
+      "sector": "finance",
+      "sub_sector": "regional bank",
+      "match": "token"
+    },
+    {
+      "keyword": "syariah",
+      "sector": "finance",
+      "sub_sector": "sharia finance",
+      "match": "contains"
+    },
+    {
+      "keyword": "bni",
+      "sector": "finance",
+      "sub_sector": "banking",
+      "match": "prefix"
+    },
+    {
+      "keyword": "bri",
+      "sector": "finance",
+      "sub_sector": "banking",
+      "match": "token"
+    },
+    {
+      "keyword": "bca",
+      "sector": "finance",
+      "sub_sector": "banking",
+      "match": "token"
+    },
+    {
+      "keyword": "mandiri",
+      "sector": "finance",
+      "sub_sector": "banking",
+      "match": "token"
+    },
+    {
+      "keyword": "btn",
+      "sector": "finance",
+      "sub_sector": "banking",
+      "match": "token"
+    },
+    {
+      "keyword": "ojk",
+      "sector": "finance",
+      "sub_sector": "regulator",
+      "match": "token"
+    },
+    {
+      "keyword": "bi",
+      "sector": "finance",
+      "sub_sector": "central bank",
+      "match": "token"
+    },
+    {
+      "keyword": "reasuransi",
+      "sector": "finance",
+      "sub_sector": "reinsurance",
+      "match": "contains"
+    },
+    {
+      "keyword": "asuransi",
+      "sector": "finance",
+      "sub_sector": "insurance",
+      "match": "contains"
+    },
+    {
+      "keyword": "insurance",
+      "sector": "finance",
+      "sub_sector": "insurance",
+      "match": "contains"
+    },
+    {
+      "keyword": "assurance",
+      "sector": "finance",
+      "sub_sector": "insurance",
+      "match": "contains"
+    },
+    {
+      "keyword": "sekuritas",
+      "sector": "finance",
+      "sub_sector": "securities",
+      "match": "contains"
+    },
+    {
+      "keyword": "securities",
+      "sector": "finance",
+      "sub_sector": "securities",
+      "match": "contains"
+    },
+    {
+      "keyword": "finance",
+      "sector": "finance",
+      "sub_sector": "multifinance",
+      "match": "contains"
+    },
+    {
+      "keyword": "finansial",
+      "sector": "finance",
+      "sub_sector": "",
+      "match": "contains"
+    },
+    {
+      "keyword": "fintech",
+      "sector": "finance",
+      "sub_sector": "fintech",
+      "match": "contains"
+    },
+    {
+      "keyword": "payment",
+      "sector": "finance",
+      "sub_sector": "payment",
+      "match": "contains"
+    },
+    {
+      "keyword": "pay",
+      "sector": "finance",
+      "sub_sector": "payment",
+      "match": "token"
+    },
+    {
+      "keyword": "kredit",
+      "sector": "finance",
+      "sub_sector": "credit",
+      "match": "contains"
+    },
+    {
+      "keyword": "pinjam",
+      "sector": "finance",
+      "sub_sector": "lending",
+      "match": "prefix"
+    },
+    {
+      "keyword": "gadai",
+      "sector": "finance",
+      "sub_sector": "pawn",
+      "match": "contains"
+    },
+    {
+      "keyword": "idx",
+      "sector": "finance",
+      "sub_sector": "stock exchange",
+      "match": "token"
+    },
+    {
+      "keyword": "ksei",
+      "sector": "finance",
+      "sub_sector": "securities",
+      "match": "token"
+    },
+    {
+      "keyword": "kpei",
+      "sector": "finance",
+      "sub_sector": "clearing",
+      "match": "token"
+    },
+    {
+      "keyword": "kliring",
+      "sector": "finance",
+      "sub_sector": "clearing",
+      "match": "prefix"
+    },
+    {
+      "keyword": "taspen",
+      "sector": "finance",
+      "sub_sector": "pension",
+      "match": "token"
+    },
+    {
+      "keyword": "asabri",
+      "sector": "finance",
+      "sub_sector": "pension",
+      "match": "token"
+    },
+    {
+      "keyword": "jamkrindo",
+      "sector": "finance",
+      "sub_sector": "guarantee",
+      "match": "token"
+    },
+    {
+      "keyword": "askrindo",
+      "sector": "finance",
+      "sub_sector": "insurance",
+      "match": "token"
+    },
+    {
+      "keyword": "lps",
+      "sector": "finance",
+      "sub_sector": "deposit insurance",
+      "match": "token"
+    },
+    {
+      "keyword": "adira",
+      "sector": "finance",
+      "sub_sector": "multifinance",
+      "match": "prefix"
+    },
+    {
+      "keyword": "rs",
+      "sector": "health",
+      "sub_sector": "hospital",
+      "match": "token"
+    },
+    {
+      "keyword": "rsu",
+      "sector": "health",
+      "sub_sector": "hospital",
+      "match": "prefix"
+    },
+    {
+      "keyword": "rsia",
+      "sector": "health",
+      "sub_sector": "hospital",
+      "match": "prefix"
+    },
+    {
+      "keyword": "rsj",
+      "sector": "health",
+      "sub_sector": "hospital",
+      "match": "prefix"
+    },
+    {
+      "keyword": "rumahsakit",
+      "sector": "health",
+      "sub_sector": "hospital",
+      "match": "contains"
+    },
+    {
+      "keyword": "hospital",
+      "sector": "health",
+      "sub_sector": "hospital",
+      "match": "contains"
+    },
+    {
+      "keyword": "siloam",
+      "sector": "health",
+      "sub_sector": "hospital group",
+      "match": "prefix"
+    },
+    {
+      "keyword": "hermina",
+      "sector": "health",
+      "sub_sector": "hospital group",
+      "match": "prefix"
+    },
+    {
+      "keyword": "mitrakeluarga",
+      "sector": "health",
+      "sub_sector": "hospital group",
+      "match": "prefix"
+    },
+    {
+      "keyword": "mayapada",
+      "sector": "health",
+      "sub_sector": "hospital group",
+      "match": "prefix"
+    },
+    {
+      "keyword": "primaya",
+      "sector": "health",
+      "sub_sector": "hospital group",
+      "match": "prefix"
+    },
+    {
+      "keyword": "puskesmas",
+      "sector": "health",
+      "sub_sector": "primary care",
+      "match": "contains"
+    },
+    {
+      "keyword": "dinkes",
+      "sector": "health",
+      "sub_sector": "health office",
+      "match": "prefix"
+    },
+    {
+      "keyword": "kesehatan",
+      "sector": "health",
+      "sub_sector": "",
+      "match": "contains"
+    },
+    {
+      "keyword": "klinik",
+      "sector": "health",
+      "sub_sector": "clinic",
+      "match": "token"
+    },
+    {
+      "keyword": "bpjs",
+      "sector": "health",
+      "sub_sector": "insurance",
+      "match": "prefix"
+    },
+    {
+      "keyword": "farmasi",
+      "sector": "health",
+      "sub_sector": "pharma",
+      "match": "contains"
+    },
+    {
+      "keyword": "farma",
+      "sector": "health",
+      "sub_sector": "pharma",
+      "match": "prefix"
+    },
+    {
+      "keyword": "apotek",
+      "sector": "health",
+      "sub_sector": "pharmacy",
+      "match": "prefix"
+    },
+    {
+      "keyword": "medika",
+      "sector": "health",
+      "sub_sector": "",
+      "match": "contains"
+    },
+    {
+      "keyword": "medical",
+      "sector": "health",
+      "sub_sector": "",
+      "match": "contains"
+    },
+    {
+      "keyword": "bpom",
+      "sector": "health",
+      "sub_sector": "regulator",
+      "match": "token"
+    },
+    {
+      "keyword": "pln",
+      "sector": "energy",
+      "sub_sector": "electricity",
+      "match": "prefix"
+    },
+    {
+      "keyword": "pertamina",
+      "sector": "energy",
+      "sub_sector": "oil and gas",
+      "match": "prefix"
+    },
+    {
+      "keyword": "pgn",
+      "sector": "energy",
+      "sub_sector": "gas",
+      "match": "token"
+    },
+    {
+      "keyword": "esdm",
+      "sector": "energy",
+      "sub_sector": "ministry/agency",
+      "match": "token"
+    },
+    {
+      "keyword": "migas",
+      "sector": "energy",
+      "sub_sector": "oil and gas",
+      "match": "contains"
+    },
+    {
+      "keyword": "energi",
+      "sector": "energy",
+      "sub_sector": "",
+      "match": "contains"
+    },
+    {
+      "keyword": "energy",
+      "sector": "energy",
+      "sub_sector": "",
+      "match": "contains"
+    },
+    {
+      "keyword": "listrik",
+      "sector": "energy",
+      "sub_sector": "electricity",
+      "match": "contains"
+    },
+    {
+      "keyword": "tambang",
+      "sector": "energy",
+      "sub_sector": "mining",
+      "match": "contains"
+    },
+    {
+      "keyword": "mining",
+      "sector": "energy",
+      "sub_sector": "mining",
+      "match": "contains"
+    },
+    {
+      "keyword": "batubara",
+      "sector": "energy",
+      "sub_sector": "coal",
+      "match": "contains"
+    },
+    {
+      "keyword": "geothermal",
+      "sector": "energy",
+      "sub_sector": "geothermal",
+      "match": "contains"
+    },
+    {
+      "keyword": "panasbumi",
+      "sector": "energy",
+      "sub_sector": "geothermal",
+      "match": "contains"
+    },
+    {
+      "keyword": "nikel",
+      "sector": "energy",
+      "sub_sector": "mining",
+      "match": "contains"
+    },
+    {
+      "keyword": "nickel",
+      "sector": "energy",
+      "sub_sector": "mining",
+      "match": "contains"
+    },
+    {
+      "keyword": "petro",
+      "sector": "energy",
+      "sub_sector": "oil and gas",
+      "match": "prefix"
+    },
+    {
+      "keyword": "antam",
+      "sector": "energy",
+      "sub_sector": "mining",
+      "match": "token"
+    },
+    {
+      "keyword": "timah",
+      "sector": "energy",
+      "sub_sector": "mining",
+      "match": "token"
+    },
+    {
+      "keyword": "bukitasam",
+      "sector": "energy",
+      "sub_sector": "mining",
+      "match": "token"
+    },
+    {
+      "keyword": "inalum",
+      "sector": "energy",
+      "sub_sector": "mining",
+      "match": "token"
+    },
+    {
+      "keyword": "mind",
+      "sector": "energy",
+      "sub_sector": "mining holding",
+      "match": "token"
+    },
+    {
+      "keyword": "medco",
+      "sector": "energy",
+      "sub_sector": "oil and gas",
+      "match": "token"
+    },
+    {
+      "keyword": "medcoenergi",
+      "sector": "energy",
+      "sub_sector": "oil and gas",
+      "match": "prefix"
+    },
+    {
+      "keyword": "adaro",
+      "sector": "energy",
+      "sub_sector": "mining",
+      "match": "prefix"
+    },
+    {
+      "keyword": "kai",
+      "sector": "transportation",
+      "sub_sector": "rail",
+      "match": "token"
+    },
+    {
+      "keyword": "kereta",
+      "sector": "transportation",
+      "sub_sector": "rail",
+      "match": "contains"
+    },
+    {
+      "keyword": "kcic",
+      "sector": "transportation",
+      "sub_sector": "rail",
+      "match": "token"
+    },
+    {
+      "keyword": "lrt",
+      "sector": "transportation",
+      "sub_sector": "rail",
+      "match": "prefix"
+    },
+    {
+      "keyword": "mrt",
+      "sector": "transportation",
+      "sub_sector": "rail",
+      "match": "prefix"
+    },
+    {
+      "keyword": "pelindo",
+      "sector": "transportation",
+      "sub_sector": "ports",
+      "match": "prefix"
+    },
+    {
+      "keyword": "pelabuhan",
+      "sector": "transportation",
+      "sub_sector": "ports",
+      "match": "contains"
+    },
+    {
+      "keyword": "pelayaran",
+      "sector": "transportation",
+      "sub_sector": "shipping",
+      "match": "contains"
+    },
+    {
+      "keyword": "angkasapura",
+      "sector": "transportation",
+      "sub_sector": "airports",
+      "match": "prefix"
+    },
+    {
+      "keyword": "injourney",
+      "sector": "transportation",
+      "sub_sector": "airports",
+      "match": "prefix"
+    },
+    {
+      "keyword": "bandara",
+      "sector": "transportation",
+      "sub_sector": "airports",
+      "match": "contains"
+    },
+    {
+      "keyword": "airport",
+      "sector": "transportation",
+      "sub_sector": "airports",
+      "match": "contains"
+    },
+    {
+      "keyword": "garuda",
+      "sector": "transportation",
+      "sub_sector": "airline",
+      "match": "token"
+    },
+    {
+      "keyword": "citilink",
+      "sector": "transportation",
+      "sub_sector": "airline",
+      "match": "prefix"
+    },
+    {
+      "keyword": "lionair",
+      "sector": "transportation",
+      "sub_sector": "airline",
+      "match": "prefix"
+    },
+    {
+      "keyword": "batikair",
+      "sector": "transportation",
+      "sub_sector": "airline",
+      "match": "prefix"
+    },
+    {
+      "keyword": "superairjet",
+      "sector": "transportation",
+      "sub_sector": "airline",
+      "match": "prefix"
+    },
+    {
+      "keyword": "wingsair",
+      "sector": "transportation",
+      "sub_sector": "airline",
+      "match": "prefix"
+    },
+    {
+      "keyword": "airasia",
+      "sector": "transportation",
+      "sub_sector": "airline",
+      "match": "prefix"
+    },
+    {
+      "keyword": "pelitaair",
+      "sector": "transportation",
+      "sub_sector": "airline",
+      "match": "prefix"
+    },
+    {
+      "keyword": "susiair",
+      "sector": "transportation",
+      "sub_sector": "airline",
+      "match": "prefix"
+    },
+    {
+      "keyword": "transnusa",
+      "sector": "transportation",
+      "sub_sector": "airline",
+      "match": "prefix"
+    },
+    {
+      "keyword": "pelni",
+      "sector": "transportation",
+      "sub_sector": "shipping",
+      "match": "token"
+    },
+    {
+      "keyword": "asdp",
+      "sector": "transportation",
+      "sub_sector": "ferry",
+      "match": "token"
+    },
+    {
+      "keyword": "damri",
+      "sector": "transportation",
+      "sub_sector": "bus",
+      "match": "token"
+    },
+    {
+      "keyword": "jasamarga",
+      "sector": "transportation",
+      "sub_sector": "toll roads",
+      "match": "prefix"
+    },
+    {
+      "keyword": "dephub",
+      "sector": "transportation",
+      "sub_sector": "ministry",
+      "match": "token"
+    },
+    {
+      "keyword": "kemenhub",
+      "sector": "transportation",
+      "sub_sector": "ministry",
+      "match": "token"
+    },
+    {
+      "keyword": "airnav",
+      "sector": "transportation",
+      "sub_sector": "air navigation",
+      "match": "prefix"
+    },
+    {
+      "keyword": "transjakarta",
+      "sector": "transportation",
+      "sub_sector": "public transport",
+      "match": "token"
+    },
+    {
+      "keyword": "telkom",
+      "sector": "ict",
+      "sub_sector": "telecom",
+      "match": "prefix"
+    },
+    {
+      "keyword": "telekomunikasi",
+      "sector": "ict",
+      "sub_sector": "telecom",
+      "match": "contains"
+    },
+    {
+      "keyword": "telecom",
+      "sector": "ict",
+      "sub_sector": "telecom",
+      "match": "contains"
+    },
+    {
+      "keyword": "indosat",
+      "sector": "ict",
+      "sub_sector": "telecom",
+      "match": "prefix"
+    },
+    {
+      "keyword": "xl",
+      "sector": "ict",
+      "sub_sector": "telecom",
+      "match": "token"
+    },
+    {
+      "keyword": "axiata",
+      "sector": "ict",
+      "sub_sector": "telecom",
+      "match": "contains"
+    },
+    {
+      "keyword": "smartfren",
+      "sector": "ict",
+      "sub_sector": "telecom",
+      "match": "token"
+    },
+    {
+      "keyword": "indihome",
+      "sector": "ict",
+      "sub_sector": "isp",
+      "match": "token"
+    },
+    {
+      "keyword": "myrepublic",
+      "sector": "ict",
+      "sub_sector": "isp",
+      "match": "token"
+    },
+    {
+      "keyword": "firstmedia",
+      "sector": "ict",
+      "sub_sector": "isp",
+      "match": "token"
+    },
+    {
+      "keyword": "iconnet",
+      "sector": "ict",
+      "sub_sector": "isp",
+      "match": "token"
+    },
+    {
+      "keyword": "iconplus",
+      "sector": "ict",
+      "sub_sector": "isp",
+      "match": "token"
+    },
+    {
+      "keyword": "moratel",
+      "sector": "ict",
+      "sub_sector": "isp",
+      "match": "token"
+    },
+    {
+      "keyword": "biznet",
+      "sector": "ict",
+      "sub_sector": "isp",
+      "match": "prefix"
+    },
+    {
+      "keyword": "lintasarta",
+      "sector": "ict",
+      "sub_sector": "",
+      "match": "token"
+    },
+    {
+      "keyword": "internet",
+      "sector": "ict",
+      "sub_sector": "isp",
+      "match": "contains"
+    },
+    {
+      "keyword": "broadband",
+      "sector": "ict",
+      "sub_sector": "isp",
+      "match": "contains"
+    },
+    {
+      "keyword": "hosting",
+      "sector": "ict",
+      "sub_sector": "hosting",
+      "match": "contains"
+    },
+    {
+      "keyword": "datacenter",
+      "sector": "ict",
+      "sub_sector": "data center",
+      "match": "contains"
+    },
+    {
+      "keyword": "cloud",
+      "sector": "ict",
+      "sub_sector": "cloud",
+      "match": "contains"
+    },
+    {
+      "keyword": "isp",
+      "sector": "ict",
+      "sub_sector": "isp",
+      "match": "token"
+    },
+    {
+      "keyword": "apjii",
+      "sector": "ict",
+      "sub_sector": "association",
+      "match": "token"
+    },
+    {
+      "keyword": "kominfo",
+      "sector": "ict",
+      "sub_sector": "ministry",
+      "match": "token"
+    },
+    {
+      "keyword": "komdigi",
+      "sector": "ict",
+      "sub_sector": "ministry",
+      "match": "token"
+    },
+    {
+      "keyword": "bssn",
+      "sector": "ict",
+      "sub_sector": "cyber agency",
+      "match": "token"
+    },
+    {
+      "keyword": "pandi",
+      "sector": "ict",
+      "sub_sector": "registry",
+      "match": "token"
+    },
+    {
+      "keyword": "tni",
+      "sector": "defense",
+      "sub_sector": "",
+      "match": "token"
+    },
+    {
+      "keyword": "kemhan",
+      "sector": "defense",
+      "sub_sector": "ministry",
+      "match": "token"
+    },
+    {
+      "keyword": "pertahanan",
+      "sector": "defense",
+      "sub_sector": "",
+      "match": "contains"
+    },
+    {
+      "keyword": "pindad",
+      "sector": "defense",
+      "sub_sector": "industry",
+      "match": "token"
+    },
+    {
+      "keyword": "pal",
+      "sector": "defense",
+      "sub_sector": "shipbuilding",
+      "match": "token"
+    },
+    {
+      "keyword": "dahana",
+      "sector": "defense",
+      "sub_sector": "industry",
+      "match": "token"
+    },
+    {
+      "keyword": "defend",
+      "sector": "defense",
+      "sub_sector": "industry holding",
+      "match": "prefix"
+    },
+    {
+      "keyword": "dirgantara",
+      "sector": "defense",
+      "sub_sector": "aerospace",
+      "match": "prefix"
+    },
+    {
+      "keyword": "pemkab",
+      "sector": "government",
+      "sub_sector": "regency",
+      "match": "prefix"
+    },
+    {
+      "keyword": "pemkot",
+      "sector": "government",
+      "sub_sector": "city",
+      "match": "prefix"
+    },
+    {
+      "keyword": "pemprov",
+      "sector": "government",
+      "sub_sector": "province",
+      "match": "prefix"
+    },
+    {
+      "keyword": "kab",
+      "sector": "government",
+      "sub_sector": "regency",
+      "match": "token"
+    },
+    {
+      "keyword": "kota",
+      "sector": "government",
+      "sub_sector": "city",
+      "match": "token"
+    },
+    {
+      "keyword": "dpr",
+      "sector": "government",
+      "sub_sector": "legislature",
+      "match": "token"
+    },
+    {
+      "keyword": "dprd",
+      "sector": "government",
+      "sub_sector": "legislature",
+      "match": "prefix"
+    }
+  ],
+  "discovery": {
+    "tranco_list_url": "https://tranco-list.eu/top-1m.csv.zip",
+    "tranco_id_url": "https://tranco-list.eu/top-1m-id",
+    "keep_suffix": ".id",
+    "crtsh_enabled": true,
+    "crtsh_url": "https://crt.sh/",
+    "crtsh_patterns": [
+      "%.go.id",
+      "%.ponpes.id"
+    ],
+    "crtsh_exclude_expired": true,
+    "crtsh_timeout_sec": 180,
+    "crtsh_max_retries": 3,
+    "crtsh_backoff_sec": 30,
+    "crtsh_delay_between_queries_sec": 5,
+    "crtsh_split_on_failure": true,
+    "crtsh_max_split_queries": 300,
+    "crtsh_drop_first_labels": [
+      "cpanel",
+      "webmail",
+      "webdisk",
+      "whm",
+      "cpcalendars",
+      "cpcontacts",
+      "autodiscover",
+      "autoconfig",
+      "mail",
+      "smtp",
+      "imap",
+      "pop",
+      "pop3",
+      "mta-sts"
+    ],
+    "resolve_during_discovery": true,
+    "resolve_concurrency": 20,
+    "http_user_agent": "pqscan/1.0 (academic TLS measurement; discovery only)"
+  },
+  "iptoasn_v4_url": "https://iptoasn.com/data/ip2asn-v4.tsv.gz",
+  "iptoasn_v6_url": "https://iptoasn.com/data/ip2asn-v6.tsv.gz",
+  "asn_refresh_days": 0,
+  "cdn_cname_patterns": [
+    {
+      "pattern": "cdn.cloudflare.net",
+      "provider": "Cloudflare"
+    },
+    {
+      "pattern": "cloudflare.net",
+      "provider": "Cloudflare"
+    },
+    {
+      "pattern": "cloudflare",
+      "provider": "Cloudflare"
+    },
+    {
+      "pattern": "cloudfront.net",
+      "provider": "Amazon CloudFront"
+    },
+    {
+      "pattern": "akamaiedge.net",
+      "provider": "Akamai"
+    },
+    {
+      "pattern": "akamaiedge-staging.net",
+      "provider": "Akamai"
+    },
+    {
+      "pattern": "edgekey.net",
+      "provider": "Akamai"
+    },
+    {
+      "pattern": "edgesuite.net",
+      "provider": "Akamai"
+    },
+    {
+      "pattern": "akamaized.net",
+      "provider": "Akamai"
+    },
+    {
+      "pattern": "akamai.net",
+      "provider": "Akamai"
+    },
+    {
+      "pattern": "akamaihd.net",
+      "provider": "Akamai"
+    },
+    {
+      "pattern": "akamaitechnologies.com",
+      "provider": "Akamai"
+    },
+    {
+      "pattern": "akadns.net",
+      "provider": "Akamai"
+    },
+    {
+      "pattern": "fastly.net",
+      "provider": "Fastly"
+    },
+    {
+      "pattern": "fastlylb.net",
+      "provider": "Fastly"
+    },
+    {
+      "pattern": "azureedge.net",
+      "provider": "Microsoft Azure CDN"
+    },
+    {
+      "pattern": "azurefd.net",
+      "provider": "Microsoft Azure Front Door"
+    },
+    {
+      "pattern": "t-msedge.net",
+      "provider": "Microsoft Azure Front Door"
+    },
+    {
+      "pattern": "googleusercontent.com",
+      "provider": "Google Cloud"
+    },
+    {
+      "pattern": "googlehosted.com",
+      "provider": "Google"
+    },
+    {
+      "pattern": "cdn77.org",
+      "provider": "CDN77"
+    },
+    {
+      "pattern": "cdn77.net",
+      "provider": "CDN77"
+    },
+    {
+      "pattern": "rsc.cdn77.org",
+      "provider": "CDN77"
+    },
+    {
+      "pattern": "incapdns.net",
+      "provider": "Imperva"
+    },
+    {
+      "pattern": "impervadns.net",
+      "provider": "Imperva"
+    },
+    {
+      "pattern": "edgecastcdn.net",
+      "provider": "Edgio (EdgeCast)"
+    },
+    {
+      "pattern": "systemcdn.net",
+      "provider": "Edgio (EdgeCast)"
+    },
+    {
+      "pattern": "llnwd.net",
+      "provider": "Edgio (Limelight)"
+    },
+    {
+      "pattern": "llnw.net",
+      "provider": "Edgio (Limelight)"
+    },
+    {
+      "pattern": "b-cdn.net",
+      "provider": "Bunny CDN"
+    },
+    {
+      "pattern": "stackpathdns.com",
+      "provider": "StackPath"
+    },
+    {
+      "pattern": "stackpathcdn.com",
+      "provider": "StackPath"
+    },
+    {
+      "pattern": "hwcdn.net",
+      "provider": "StackPath (Highwinds)"
+    },
+    {
+      "pattern": "cdngc.net",
+      "provider": "CDNetworks"
+    },
+    {
+      "pattern": "gccdn.net",
+      "provider": "CDNetworks"
+    },
+    {
+      "pattern": "panthercdn.com",
+      "provider": "CDNetworks"
+    },
+    {
+      "pattern": "kxcdn.com",
+      "provider": "KeyCDN"
+    },
+    {
+      "pattern": "sucuri.net",
+      "provider": "Sucuri"
+    },
+    {
+      "pattern": "vercel-dns.com",
+      "provider": "Vercel"
+    },
+    {
+      "pattern": "netlifyglobalcdn.com",
+      "provider": "Netlify"
+    },
+    {
+      "pattern": "netlify.app",
+      "provider": "Netlify"
+    },
+    {
+      "pattern": "alikunlun.com",
+      "provider": "Alibaba Cloud CDN"
+    },
+    {
+      "pattern": "alikunlun.net",
+      "provider": "Alibaba Cloud CDN"
+    },
+    {
+      "pattern": "kunlunca.com",
+      "provider": "Alibaba Cloud CDN"
+    },
+    {
+      "pattern": "tbcache.com",
+      "provider": "Alibaba Cloud CDN"
+    },
+    {
+      "pattern": "cdn.dnsv1.com",
+      "provider": "Tencent Cloud CDN"
+    },
+    {
+      "pattern": "tdnsv5.com",
+      "provider": "Tencent Cloud CDN"
+    },
+    {
+      "pattern": "wscloudcdn.com",
+      "provider": "Wangsu"
+    },
+    {
+      "pattern": "wsdvs.com",
+      "provider": "Wangsu"
+    },
+    {
+      "pattern": "wscdns.com",
+      "provider": "Wangsu"
+    },
+    {
+      "pattern": "lxdns.com",
+      "provider": "Wangsu"
+    },
+    {
+      "pattern": "bytecdn.cn",
+      "provider": "BytePlus"
+    },
+    {
+      "pattern": "cdn.bytedance.net",
+      "provider": "BytePlus"
+    },
+    {
+      "pattern": "gcdn.co",
+      "provider": "Gcore"
+    },
+    {
+      "pattern": "gcorelabs.net",
+      "provider": "Gcore"
+    },
+    {
+      "pattern": "qiniudns.com",
+      "provider": "Qiniu"
+    },
+    {
+      "pattern": "cdnetworks.net",
+      "provider": "CDNetworks"
+    },
+    {
+      "pattern": "edgeone.app",
+      "provider": "Tencent EdgeOne"
+    },
+    {
+      "pattern": "myqcloud.com",
+      "provider": "Tencent Cloud"
+    }
+  ],
+  "cdn_asns": [
+    {
+      "asn": 13335,
+      "provider": "Cloudflare"
+    },
+    {
+      "asn": 209242,
+      "provider": "Cloudflare"
+    },
+    {
+      "asn": 20940,
+      "provider": "Akamai"
+    },
+    {
+      "asn": 16625,
+      "provider": "Akamai"
+    },
+    {
+      "asn": 16702,
+      "provider": "Akamai"
+    },
+    {
+      "asn": 21342,
+      "provider": "Akamai"
+    },
+    {
+      "asn": 21399,
+      "provider": "Akamai"
+    },
+    {
+      "asn": 32787,
+      "provider": "Akamai"
+    },
+    {
+      "asn": 35994,
+      "provider": "Akamai"
+    },
+    {
+      "asn": 54113,
+      "provider": "Fastly"
+    },
+    {
+      "asn": 60068,
+      "provider": "CDN77"
+    },
+    {
+      "asn": 19551,
+      "provider": "Imperva"
+    },
+    {
+      "asn": 62571,
+      "provider": "Imperva"
+    },
+    {
+      "asn": 15133,
+      "provider": "Edgio (EdgeCast)"
+    },
+    {
+      "asn": 22822,
+      "provider": "Edgio (Limelight)"
+    },
+    {
+      "asn": 30148,
+      "provider": "Sucuri"
+    },
+    {
+      "asn": 33438,
+      "provider": "StackPath"
+    },
+    {
+      "asn": 20446,
+      "provider": "StackPath (Highwinds)"
+    },
+    {
+      "asn": 36408,
+      "provider": "CDNetworks"
+    },
+    {
+      "asn": 38107,
+      "provider": "CDNetworks"
+    },
+    {
+      "asn": 200325,
+      "provider": "Bunny CDN"
+    },
+    {
+      "asn": 199524,
+      "provider": "Gcore"
+    }
+  ],
+  "blockpage_ips": [
+    "36.86.63.185",
+    "182.23.79.195",
+    "139.255.196.196"
+  ],
+  "blockpage_cert_names": [
+    "internetpositif.id",
+    "internet-positif.info",
+    "internet-positif.org",
+    "aduankonten.id",
+    "trustpositif.kominfo.go.id",
+    "trustpositif.komdigi.go.id",
+    "uzone.id"
+  ]
+}

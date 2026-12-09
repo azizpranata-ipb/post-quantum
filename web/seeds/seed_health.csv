@@ -1,0 +1,304 @@
+﻿domain,sector,sub_sector,organization,source
+kemkes.go.id,health,ministry/agency,Kementerian Kesehatan Republik Indonesia,Kemenkes homepage https://www.kemkes.go.id/id/home (accessed 2026-12-09)
+setjen.kemkes.go.id,health,ministry/agency,Sekretariat Jenderal Kementerian Kesehatan,linked from Kemenkes homepage https://www.kemkes.go.id/id/home (2026-12-09)
+itjen.kemkes.go.id,health,ministry/agency,Inspektorat Jenderal Kementerian Kesehatan,linked from Kemenkes homepage https://www.kemkes.go.id/id/home (2026-12-09)
+keslan.kemkes.go.id,health,ministry/agency,Direktorat Jenderal Kesehatan Lanjutan Kemenkes,linked from Kemenkes homepage https://www.kemkes.go.id/id/home (2026-12-09)
+kesprimkom.kemkes.go.id,health,ministry/agency,Direktorat Jenderal Kesehatan Primer dan Komunitas Kemenkes,linked from Kemenkes homepage https://www.kemkes.go.id/id/home (2026-12-09)
+p2.kemkes.go.id,health,ministry/agency,Direktorat Jenderal Penanggulangan Penyakit Kemenkes,linked from Kemenkes homepage https://www.kemkes.go.id/id/home (2026-12-09)
+farmalkes.kemkes.go.id,health,ministry/agency,Direktorat Jenderal Farmasi dan Alat Kesehatan Kemenkes,linked from Kemenkes homepage https://www.kemkes.go.id/id/home (2026-12-09)
+ditjen-sdmk.kemkes.go.id,health,ministry/agency,Direktorat Jenderal Sumber Daya Manusia Kesehatan Kemenkes,linked from Kemenkes homepage https://www.kemkes.go.id/id/home (2026-12-09)
+www.badankebijakan.kemkes.go.id,health,ministry/agency,Badan Kebijakan Pembangunan Kesehatan Kemenkes,linked from Kemenkes homepage https://www.kemkes.go.id/id/home (2026-12-09)
+jdih.kemkes.go.id,health,ministry/agency,JDIH Kementerian Kesehatan,linked from Kemenkes homepage https://www.kemkes.go.id/id/home (2026-12-09)
+lpse.kemkes.go.id,health,ministry/agency,LPSE Kementerian Kesehatan (e-procurement),linked from Kemenkes homepage https://www.kemkes.go.id/id/home (2026-12-09)
+pusatkrisis.kemkes.go.id,health,ministry/agency,Pusat Krisis Kesehatan Kemenkes,linked from Kemenkes homepage https://www.kemkes.go.id/id/home (2026-12-09)
+satusehat.kemkes.go.id,health,national platform,SATUSEHAT Platform (Kemenkes),linked from Kemenkes homepage https://www.kemkes.go.id/id/home (2026-12-09)
+satudata.kemkes.go.id,health,national platform,Satu Data Kesehatan Kemenkes,linked from Kemenkes homepage https://www.kemkes.go.id/id/home (2026-12-09)
+ayosehat.kemkes.go.id,health,national platform,Ayo Sehat (Kemenkes health promotion portal),linked from Kemenkes homepage https://www.kemkes.go.id/id/home (2026-12-09)
+rs.kemkes.go.id,health,national platform,Holding Rumah Sakit Kemenkes portal,linked from Kemenkes homepage https://www.kemkes.go.id/id/home (2026-12-09)
+sirs.kemkes.go.id,health,national platform,SIRS / RS Online Kemenkes (hospital registry),"own site title ""RS Online"" https://sirs.kemkes.go.id/fo/ (2026-12-09)"
+www.bpjs-kesehatan.go.id,health,health insurance,Badan Penyelenggara Jaminan Sosial Kesehatan (BPJS Kesehatan),linked from Pemprov DKI portal https://jakarta.go.id/ (2026-12-09); Wikipedia BPJS Kesehatan
+www.pom.go.id,health,regulator,Badan Pengawas Obat dan Makanan (BPOM),"own site title ""Beranda | Badan Pengawas Obat dan Makanan"" https://www.pom.go.id/ (2026-12-09)"
+biofarma.co.id,health,pharmaceutical,"PT Bio Farma (Persero), Holding BUMN Farmasi",Bio Farma holding page https://biofarma.co.id/id/holding-bumn-farmasi (2026-12-09)
+www.kimiafarma.co.id,health,pharmaceutical,PT Kimia Farma Tbk,linked from Bio Farma holding page https://biofarma.co.id/id/holding-bumn-farmasi (2026-12-09)
+indofarma.id,health,pharmaceutical,PT Indofarma Tbk,linked from Bio Farma holding page https://biofarma.co.id/id/holding-bumn-farmasi (2026-12-09)
+dinkes.acehprov.go.id,health,health office,Dinas Kesehatan Provinsi Aceh,"own site ""Dinas Kesehatan Provinsi Aceh"" https://dinkes.acehprov.go.id/ (2026-12-09)"
+dinkes.sumutprov.go.id,health,health office,Dinas Kesehatan Provinsi Sumatera Utara,Dinkes Sumut document hosted on domain https://dinkes.sumutprov.go.id/unduhan/downloadfile?id=1811 (2026-12-09)
+dinkes.kepriprov.go.id,health,health office,Dinas Kesehatan Provinsi Kepulauan Riau,"own site ""Dinas Kesehatan Provinsi Kepulauan Riau"" https://dinkes.kepriprov.go.id/ (2026-12-09)"
+dinkes.sumselprov.go.id,health,health office,Dinas Kesehatan Provinsi Sumatera Selatan,"own site ""Dinkes Sumsel - Pemerintah Provinsi Sumatera Selatan"" http://dinkes.sumselprov.go.id/ (2026-12-09)"
+dinkes.bengkuluprov.go.id,health,health office,Dinas Kesehatan Provinsi Bengkulu,"own site ""Dinas Kesehatan Provinsi Bengkulu"" https://dinkes.bengkuluprov.go.id/ (2026-12-09)"
+dinkes.jakarta.go.id,health,health office,Dinas Kesehatan Provinsi DKI Jakarta,linked from Pemprov DKI portal https://jakarta.go.id/ (2026-12-09)
+diskes.jabarprov.go.id,health,health office,Dinas Kesehatan Provinsi Jawa Barat,own site + PPID page https://diskes.jabarprov.go.id/ (2026-12-09)
+dinkes.jatengprov.go.id,health,health office,Dinas Kesehatan Provinsi Jawa Tengah,Pemprov Jateng Website OPD https://jatengprov.go.id/website-opd/ (2026-12-09)
+dinkes.jogjaprov.go.id,health,health office,Dinas Kesehatan Daerah Istimewa Yogyakarta,"own site ""Dinas Kesehatan - Daerah Istimewa Yogyakarta"" https://dinkes.jogjaprov.go.id/ (2026-12-09)"
+dinkes.jatimprov.go.id,health,health office,Dinas Kesehatan Provinsi Jawa Timur,"own site ""DINKES Prov JATIM"" https://dinkes.jatimprov.go.id/ (2026-12-09)"
+dinkes.bantenprov.go.id,health,health office,Dinas Kesehatan Provinsi Banten,linked from Pemprov Banten portal https://bantenprov.go.id/ (2026-12-09)
+diskes.baliprov.go.id,health,health office,Dinas Kesehatan Provinsi Bali,linked from Pemprov Bali portal https://baliprov.go.id/ (2026-12-09)
+dinkes.kaltimprov.go.id,health,health office,Dinas Kesehatan Provinsi Kalimantan Timur,"own site ""DINKES - KALTIM"" https://dinkes.kaltimprov.go.id/ (2026-12-09)"
+dinkes.gorontaloprov.go.id,health,health office,Dinas Kesehatan Provinsi Gorontalo,own site contact page https://dinkes.gorontaloprov.go.id/kontak-kami/ (2026-12-09)
+dinkes.sultraprov.go.id,health,health office,Dinas Kesehatan Provinsi Sulawesi Tenggara,linked from Pemprov Sultra portal https://sultraprov.go.id/ (2026-12-09)
+dinkes.malukuprov.go.id,health,health office,Dinas Kesehatan Provinsi Maluku,linked from Pemprov Maluku portal https://malukuprov.go.id/ (2026-12-09)
+dinkes.papua.go.id,health,health office,Dinas Kesehatan Provinsi Papua,"own site ""Dinas Kesehatan Provinsi Papua"" https://dinkes.papua.go.id/ (2026-12-09)"
+rsabhk.go.id,health,vertical hospital,RS Anak dan Bunda Harapan Kita,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rspaw.or.id,health,vertical hospital,RS Paru Dr. Ario Wirawan Salatiga,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rsbenmboi.go.id,health,vertical hospital,RSUP Dr. Ben Mboi Kupang,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rscm.co.id,health,vertical hospital,RSUPN Dr. Cipto Mangunkusumo,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rsleimena.go.id,health,vertical hospital,RSUP Dr. J. Leimena Ambon,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rs-kariadi.go.id,health,vertical hospital,RSUP Dr. Kariadi Semarang,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rsdjamil.co.id,health,vertical hospital,RSUP Dr. M. Djamil Padang,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+www.rsrivaiabdullah.id,health,vertical hospital,RSUP Dr. Rivai Abdullah Palembang,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+sardjito.go.id,health,vertical hospital,RSUP Dr. Sardjito Yogyakarta,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rsup-drsitanala.go.id,health,vertical hospital,RSUP Dr. Sitanala Tangerang,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rssoeradji.go.id,health,vertical hospital,RSUP Dr. Soeradji Tirtonegoro Klaten,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rstc.co.id,health,vertical hospital,RSUP Dr. Tadjuddin Chalid Makassar,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rsupwahidin.com,health,vertical hospital,RSUP Dr. Wahidin Sudirohusodo Makassar,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rs-fatmawati.go.id,health,vertical hospital,RSUP Fatmawati Jakarta,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rsham.go.id,health,vertical hospital,RSUP H. Adam Malik Medan,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rshs.go.id,health,vertical hospital,RSUP Dr. Hasan Sadikin Bandung,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rsupikn.go.id,health,vertical hospital,RSUP Ibu Kota Nusantara,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+pjnhk.go.id,health,vertical hospital,RS Jantung dan Pembuluh Darah Harapan Kita,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rsupjayapura.go.id,health,vertical hospital,RSUP Jayapura,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rsrw.go.id,health,vertical hospital,RSJ Dr. Radjiman Wediodiningrat Lawang,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rskdharmais.go.id,health,vertical hospital,RS Kanker Dharmais,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rskei.id,health,vertical hospital,RS Kardiologi Emirates Indonesia Surakarta,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rsko-jakarta.com,health,vertical hospital,RS Ketergantungan Obat Jakarta,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rsupmakassar.com,health,vertical hospital,RSUP Makassar,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rsmmbogor.go.id,health,vertical hospital,RS Dr. H. Marzoeki Mahdi Bogor,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rsmatacicendo.go.id,health,vertical hospital,RS Mata Cicendo Bandung,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rsmatamakassar.co.id,health,vertical hospital,RS Mata Makassar,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rsmh.co.id,health,vertical hospital,RSUP Dr. Mohammad Hoesin Palembang,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rso.go.id,health,vertical hospital,RS Ortopedi Prof. Dr. R. Soeharso Surakarta,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rsparurotinsulu.com,health,vertical hospital,RS Paru Dr. H.A. Rotinsulu Bandung,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+www.rspg-cisarua.co.id,health,vertical hospital,RS Paru Dr. M. Goenawan Partowidigdo Cisarua,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+suliantisarosohospital.com,health,vertical hospital,RSPI Prof. Dr. Sulianti Saroso Jakarta,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rspersahabatan.go.id,health,vertical hospital,RSUP Persahabatan Jakarta,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+profngoerahhospitalbali.com,health,vertical hospital,RSUP Prof. dr. I.G.N.G. Ngoerah Denpasar,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rspon.go.id,health,vertical hospital,RS Pusat Otak Nasional Prof. Dr. dr. Mahar Mardjono Jakarta,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rsupkandou.go.id,health,vertical hospital,RSUP Prof. Dr. R.D. Kandou Manado,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+soerojohospital.go.id,health,vertical hospital,RSJ Prof. Dr. Soerojo Magelang,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rskemenkessurabaya.go.id,health,vertical hospital,RS Kemenkes Surabaya (RSUP Surabaya),"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rsup-surakarta.go.id,health,vertical hospital,RSUP Surakarta,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rsomh.co.id,health,vertical hospital,RS Otak Dr. Drs. M. Hatta Bukittinggi,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+rsupratatotokbuyat.com,health,vertical hospital,RSUP Ratatotok Buyat,"Kemenkes RS Holding API (data of rs.kemkes.go.id/hospitals), accessed 2026-12-09, https://rs.kemkes.go.id/api/v1/hospitals?per_page=100"
+upk.kemkes.go.id,health,ministry/agency,Unit Pelayanan Kesehatan (UPK) Kementerian Kesehatan,linked from Kemenkes homepage https://www.kemkes.go.id/id/home (2026-12-09)
+kkpbatam.com,health,ministry/agency,Balai Besar Kekarantinaan Kesehatan Batam,"Ditjen P2 'UPT Ditjen P2P' list (PMK 9/2023, 10/2023), accessed 2026-12-09, https://p2.kemkes.go.id/upt-ditjen-p2p/"
+bbkkdenpasar.com,health,ministry/agency,Balai Besar Kekarantinaan Kesehatan Denpasar,"Ditjen P2 'UPT Ditjen P2P' list (PMK 9/2023, 10/2023), accessed 2026-12-09, https://p2.kemkes.go.id/upt-ditjen-p2p/"
+bbkkmedan.id,health,ministry/agency,Balai Besar Kekarantinaan Kesehatan Medan,"Ditjen P2 'UPT Ditjen P2P' list (PMK 9/2023, 10/2023), accessed 2026-12-09, https://p2.kemkes.go.id/upt-ditjen-p2p/"
+bbkksoetta.com,health,ministry/agency,Balai Besar Kekarantinaan Kesehatan Soekarno Hatta,"Ditjen P2 'UPT Ditjen P2P' list (PMK 9/2023, 10/2023), accessed 2026-12-09, https://p2.kemkes.go.id/upt-ditjen-p2p/"
+kkpsurabaya.id,health,ministry/agency,Balai Besar Kekarantinaan Kesehatan Surabaya,"Ditjen P2 'UPT Ditjen P2P' list (PMK 9/2023, 10/2023), accessed 2026-12-09, https://p2.kemkes.go.id/upt-ditjen-p2p/"
+kkppontianak.net,health,ministry/agency,Balai Kekarantinaan Kesehatan Kelas I Pontianak,"Ditjen P2 'UPT Ditjen P2P' list (PMK 9/2023, 10/2023), accessed 2026-12-09, https://p2.kemkes.go.id/upt-ditjen-p2p/"
+kespelsemarang.id,health,ministry/agency,Balai Kekarantinaan Kesehatan Kelas I Semarang,"Ditjen P2 'UPT Ditjen P2P' list (PMK 9/2023, 10/2023), accessed 2026-12-09, https://p2.kemkes.go.id/upt-ditjen-p2p/"
+bkkpalembang.com,health,ministry/agency,Balai Kekarantinaan Kesehatan Kelas I Palembang,"Ditjen P2 'UPT Ditjen P2P' list (PMK 9/2023, 10/2023), accessed 2026-12-09, https://p2.kemkes.go.id/upt-ditjen-p2p/"
+bkktanjungpinang.com,health,ministry/agency,Balai Kekarantinaan Kesehatan Kelas I Tanjung Pinang,"Ditjen P2 'UPT Ditjen P2P' list (PMK 9/2023, 10/2023), accessed 2026-12-09, https://p2.kemkes.go.id/upt-ditjen-p2p/"
+kkpbandaaceh.com,health,ministry/agency,Balai Kekarantinaan Kesehatan Kelas I Banda Aceh,"Ditjen P2 'UPT Ditjen P2P' list (PMK 9/2023, 10/2023), accessed 2026-12-09, https://p2.kemkes.go.id/upt-ditjen-p2p/"
+kespelcilacap.com,health,ministry/agency,Balai Kekarantinaan Kesehatan Kelas I Cilacap,"Ditjen P2 'UPT Ditjen P2P' list (PMK 9/2023, 10/2023), accessed 2026-12-09, https://p2.kemkes.go.id/upt-ditjen-p2p/"
+kkp-bitung.com,health,ministry/agency,Balai Kekarantinaan Kesehatan Kelas II Bitung,"Ditjen P2 'UPT Ditjen P2P' list (PMK 9/2023, 10/2023), accessed 2026-12-09, https://p2.kemkes.go.id/upt-ditjen-p2p/"
+kkpsorong.kemkes.go.id,health,ministry/agency,Balai Kekarantinaan Kesehatan Kelas II Sorong,"Ditjen P2 'UPT Ditjen P2P' list (PMK 9/2023, 10/2023), accessed 2026-12-09, https://p2.kemkes.go.id/upt-ditjen-p2p/"
+balaikarantinakesehatanbiak.com,health,ministry/agency,Balai Kekarantinaan Kesehatan Kelas II Biak,"Ditjen P2 'UPT Ditjen P2P' list (PMK 9/2023, 10/2023), accessed 2026-12-09, https://p2.kemkes.go.id/upt-ditjen-p2p/"
+kkpyogyakarta.com,health,ministry/agency,Balai Kekarantinaan Kesehatan Kelas II Yogyakarta,"Ditjen P2 'UPT Ditjen P2P' list (PMK 9/2023, 10/2023), accessed 2026-12-09, https://p2.kemkes.go.id/upt-ditjen-p2p/"
+bkksabang.kemkes.go.id,health,ministry/agency,Balai Kekarantinaan Kesehatan Kelas II Sabang,"Ditjen P2 'UPT Ditjen P2P' list (PMK 9/2023, 10/2023), accessed 2026-12-09, https://p2.kemkes.go.id/upt-ditjen-p2p/"
+bkksampit.com,health,ministry/agency,Balai Kekarantinaan Kesehatan Kelas II Sampit,"Ditjen P2 'UPT Ditjen P2P' list (PMK 9/2023, 10/2023), accessed 2026-12-09, https://p2.kemkes.go.id/upt-ditjen-p2p/"
+bkkmanokwari.com,health,ministry/agency,Balai Kekarantinaan Kesehatan Kelas II Manokwari,"Ditjen P2 'UPT Ditjen P2P' list (PMK 9/2023, 10/2023), accessed 2026-12-09, https://p2.kemkes.go.id/upt-ditjen-p2p/"
+kkplhokseumawe.com,health,ministry/agency,Balai Kekarantinaan Kesehatan Kelas II Lhokseumawe,"Ditjen P2 'UPT Ditjen P2P' list (PMK 9/2023, 10/2023), accessed 2026-12-09, https://p2.kemkes.go.id/upt-ditjen-p2p/"
+kkp-palu.com,health,ministry/agency,Balai Kekarantinaan Kesehatan Kelas II Palu,"Ditjen P2 'UPT Ditjen P2P' list (PMK 9/2023, 10/2023), accessed 2026-12-09, https://p2.kemkes.go.id/upt-ditjen-p2p/"
+siloamhospitals.com,health,private hospital group,PT Siloam International Hospitals Tbk (IDX: SILO),IDX ticker profile via stockanalysis.com https://stockanalysis.com/quote/idx/SILO/company/ + own IR page siloamhospitals.com/en/tentang-kami/hubungan-investor (2026-12-09)
+mitrakeluarga.com,health,private hospital group,PT Mitra Keluarga Karyasehat Tbk (IDX: MIKA),IDX ticker profile via stockanalysis.com https://stockanalysis.com/quote/idx/MIKA/company/ (2026-12-09)
+herminahospitals.com,health,private hospital group,PT Medikaloka Hermina Tbk (IDX: HEAL),IDX ticker profile via stockanalysis.com https://stockanalysis.com/quote/idx/HEAL/company/ (2026-12-09)
+emc.id,health,private hospital group,PT Sarana Meditama Metropolitan Tbk (IDX: SAME) - EMC Healthcare (ex-Omni),stockanalysis.com SAME profile + own IR page https://www.emc.id/id/corporate/investor-relation (2026-12-09)
+omni-hospitals.com,health,private hospital group,PT Sarana Meditama Metropolitan Tbk (IDX: SAME) - Omni Hospitals legacy site,own site naming PT Sarana Meditama Metropolitan Tbk with IR menu https://omni-hospitals.com/ (2026-12-09)
+grhakedoya.com,health,private hospital,PT Kedoya Adyaraya Tbk (IDX: RSGK) - RS EMC Grha Kedoya,stockanalysis.com RSGK profile https://stockanalysis.com/quote/idx/RSGK/company/ + own IR section (2026-12-09)
+mayapadahospital.com,health,private hospital group,PT Sejahteraraya Anugrahjaya Tbk (IDX: SRAJ) - Mayapada Hospital,stockanalysis.com SRAJ profile + SRAJ annual report hosted at mayapadahospital.com/file/investor/ (2026-12-09)
+primayahospital.com,health,private hospital group,PT Famon Awal Bros Sedaya Tbk (IDX: PRAY) - Primaya Hospital,stockanalysis.com PRAY profile + own IR https://primayahospital.com/en/investor-relation/ (2026-12-09)
+royalprima.com,health,private hospital group,PT Royal Prima Tbk (IDX: PRIM),stockanalysis.com PRIM profile + own IR https://royalprima.com/investor_relations (2026-12-09)
+bmhs.co.id,health,private hospital group,PT Bundamedik Tbk (IDX: BMHS),stockanalysis.com BMHS profile + own IR https://www.bmhs.co.id/investor-relations/ (2026-12-09)
+bunda.co.id,health,private hospital group,RS Bunda Group (business unit of PT Bundamedik Tbk),linked from https://www.bmhs.co.id/ (2026-12-09)
+rsmurniteguh.com,health,private hospital group,PT Murni Sadar Tbk (IDX: MTMH) - Murni Teguh Hospitals,stockanalysis.com MTMH profile + own IR /about-us/investor-relation (2026-12-09)
+metrohealthcareindonesia.co.id,health,private hospital group,PT Metro Healthcare Indonesia Tbk (IDX: CARE),stockanalysis.com CARE profile + own IR /investor_relations (2026-12-09)
+charliehospital.co.id,health,private hospital,PT Charlie Hospital Semarang Tbk (IDX: RSCH),stockanalysis.com RSCH profile https://stockanalysis.com/quote/idx/RSCH/company/ + own investor section (2026-12-09)
+dkhhospitals.com,health,private hospital group,PT Cipta Sarana Medika Tbk (IDX: DKHH) - DKH Hospitals,stockanalysis.com DKHH profile + own IR https://dkhhospitals.com/investor-ikhtisar/ (2026-12-09)
+prodia.co.id,health,laboratory,PT Prodia Widyahusada Tbk (IDX: PRDA),stockanalysis.com PRDA profile + own IR https://prodia.co.id/id/hubungan-investor (2026-12-09)
+diagnos.co.id,health,laboratory,PT Diagnos Laboratorium Utama Tbk (IDX: DGNS),stockanalysis.com DGNS profile + own IR https://diagnos.co.id/hubungan-investor/ ; listed on bmhs.co.id (2026-12-09)
+ihc.id,health,private hospital group,"PT Pertamina Bina Medika IHC (Indonesia Healthcare Corporation; BUMN hospital holding, not listed)",former official domain pertamedika.co.id 301-redirects to www.ihc.id (checked 2026-12-09)
+rspelni.co.id,health,private hospital,"PT Rumah Sakit PELNI (IHC group; BUMN, not listed)",own site naming PT Rumah Sakit PELNI under PT Pertamina Bina Medika IHC https://rspelni.co.id/ (2026-12-09)
+rspp.co.id,health,private hospital,"RS Pusat Pertamina (IHC group; BUMN, not listed)","own site ""IHC RS Pusat Pertamina"" https://rspp.co.id/ (2026-12-09)"
+ekahospital.com,health,private hospital group,Eka Hospital (non-listed group),own homepage https://ekahospital.com/ (2026-12-09)
+rspondokindah.co.id,health,private hospital group,RS Pondok Indah Group (non-listed),"own homepage footer ""RS Pondok Indah Group"" https://rspondokindah.co.id/ (2026-12-09)"
+columbiaasia.co.id,health,private hospital group,Columbia Asia Indonesia (non-listed),own homepage https://columbiaasia.co.id/ (2026-12-09)
+rsmoewardi.com,health,provincial hospital,RSUD Dr. Moewardi (Prov. Jawa Tengah),"Pemprov Jateng 'Website OPD' list, accessed 2026-12-09, https://jatengprov.go.id/website-opd/"
+rsmargono.jatengprov.go.id,health,provincial hospital,RSUD Prof. Dr. Margono Soekarjo (Prov. Jawa Tengah),"Pemprov Jateng 'Website OPD' list, accessed 2026-12-09, https://jatengprov.go.id/website-opd/"
+rsadhyatma.jatengprov.go.id,health,provincial hospital,"RSUD dr. Adhyatma, MPH (ex-RSUD Tugurejo, Prov. Jawa Tengah)","Pemprov Jateng 'Website OPD' list, accessed 2026-12-09, https://jatengprov.go.id/website-opd/"
+rsrehatta.jatengprov.go.id,health,provincial hospital,"RSUD dr. Rehatta (ex-RSUD Kelet, Prov. Jawa Tengah)","Pemprov Jateng 'Website OPD' list, accessed 2026-12-09, https://jatengprov.go.id/website-opd/"
+rs-amino.jatengprov.go.id,health,provincial hospital,RSJD Dr. Amino Gondohutomo (Prov. Jawa Tengah),"Pemprov Jateng 'Website OPD' list, accessed 2026-12-09, https://jatengprov.go.id/website-opd/"
+rsjd-surakarta.jatengprov.go.id,health,provincial hospital,RSJD dr. Arif Zainudin Surakarta (Prov. Jawa Tengah),"Pemprov Jateng 'Website OPD' list, accessed 2026-12-09, https://jatengprov.go.id/website-opd/"
+rsjd-sujarwadi.jatengprov.go.id,health,provincial hospital,RSJD Dr. RM. Soedjarwadi Klaten (Prov. Jawa Tengah),"Pemprov Jateng 'Website OPD' list, accessed 2026-12-09, https://jatengprov.go.id/website-opd/"
+rsmdsr.id,health,provincial hospital,RS Mata Daerah Soepardjo Roestam (Prov. Jawa Tengah),"Pemprov Jateng 'Website OPD' list, accessed 2026-12-09, https://jatengprov.go.id/website-opd/"
+rsudrsoetomo.jatimprov.go.id,health,provincial hospital,RSUD Dr. Soetomo (Prov. Jawa Timur),"hospital planning documents hosted on domain + own title, 2026-12-09, https://rsudrsoetomo.jatimprov.go.id/"
+rsuhaji.jatimprov.go.id,health,provincial hospital,RSUD Haji Provinsi Jawa Timur,"RBA/Renstra documents hosted on domain + own title, 2026-12-09, https://rsuhaji.jatimprov.go.id/"
+rsusaifulanwar.jatimprov.go.id,health,provincial hospital,RSUD Dr. Saiful Anwar Malang (Prov. Jawa Timur),"hospital service-standard documents on domain + own title, 2026-12-09"
+rssoedono.jatimprov.go.id,health,provincial hospital,RSUD dr. Soedono Madiun (Prov. Jawa Timur),"hospital PPID/SPP 2024 documents name the domain, 2026-12-09, https://rssoedono.jatimprov.go.id/ppid/"
+rspjember.jatimprov.go.id,health,provincial hospital,RS Paru Jember (Prov. Jawa Timur),"hospital documents on domain + own title, 2026-12-09"
+rsuddungus.jatimprov.go.id,health,provincial hospital,RSUD Dungus Madiun (Prov. Jawa Timur),"hospital documents on domain + own title, 2026-12-09"
+rsmm.jatimprov.go.id,health,provincial hospital,RS Mata Masyarakat Jawa Timur,"Renstra BLUD RSMM hosted on domain + own title, 2026-12-09"
+rspmanguharjo.jatimprov.go.id,health,provincial hospital,RS Paru Manguharjo (Prov. Jawa Timur),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+www.rsjmenur.jatimprov.go.id,health,provincial hospital,RS Jiwa Menur (Prov. Jawa Timur),"hospital SPP 2022/LKj documents on rsjmenur.jatimprov.go.id, 2026-12-09 (site down at check)"
+rsj.jabarprov.go.id,health,provincial hospital,RS Jiwa Provinsi Jawa Barat,"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudza.acehprov.go.id,health,provincial hospital,RSUD dr. Zainoel Abidin (Prov. Aceh),"hospital documents on domain + own title, 2026-12-09"
+rsj.acehprov.go.id,health,provincial hospital,Rumah Sakit Jiwa Aceh,"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09 (acehprov.go.id wildcard DNS)"
+rsuhajimedan.sumutprov.go.id,health,provincial hospital,RSU Haji Medan (Prov. Sumatera Utara),"hospital PPID documents on domain + own title, 2026-12-09"
+rsj.sumutprov.go.id,health,provincial hospital,RSJ Prof. Dr. Muhammad Ildrem (Prov. Sumatera Utara),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsjhbsaanin.sumbarprov.go.id,health,provincial hospital,RSJ Prof. HB. Saanin Padang (Prov. Sumatera Barat),"hospital documents on domain + own title, 2026-12-09"
+rsudmnatsir.sumbarprov.go.id,health,provincial hospital,RSUD Mohammad Natsir Solok (Prov. Sumatera Barat),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsparu.sumbarprov.go.id,health,provincial hospital,RS Paru Sumatera Barat,"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudarifinachmad.riau.go.id,health,provincial hospital,RSUD Arifin Achmad Provinsi Riau,"Kemenparekraf Indonesia.travel health-tourism listing + own title, 2026-12-09"
+rsudpetalabumi.riau.go.id,health,provincial hospital,RSUD Petala Bumi (Prov. Riau),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudtpi.kepriprov.go.id,health,provincial hospital,RSUD Raja Ahmad Tabib (Prov. Kepulauan Riau),"Indonesia.travel listing + own title, 2026-12-09"
+rsjkoehd.kepriprov.go.id,health,provincial hospital,RSJKO Engku Haji Daud (Prov. Kepulauan Riau),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.sumselprov.go.id,health,provincial hospital,RSUD Siti Fatimah Provinsi Sumatera Selatan,"hospital page on domain + own title, 2026-12-09"
+rsud-soekarno.babelprov.go.id,health,provincial hospital,RSUD Dr. (H.C.) Ir. Soekarno (Prov. Kep. Bangka Belitung),"Indonesia.travel listing + own title, 2026-12-09"
+rskj.bengkuluprov.go.id,health,provincial hospital,RSKJ Soeprapto Provinsi Bengkulu,"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudam.lampungprov.go.id,health,provincial hospital,RSUD Dr. H. Abdul Moeloek (Prov. Lampung),"hospital SPP document states ""Website: rsudam.lampungprov.go.id"", 2026-12-09"
+rsj.lampungprov.go.id,health,provincial hospital,RS Jiwa Daerah Provinsi Lampung,"hospital PPID report/documents on domain, 2026-12-09"
+rsud.bantenprov.go.id,health,provincial hospital,RSUD Provinsi Banten,"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudcilograng.bantenprov.go.id,health,provincial hospital,RSUD Uwes Qorny Cilograng (Prov. Banten),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsprespira.jogjaprov.go.id,health,provincial hospital,RS Paru Respira (Prov. DIY),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+grhasia.jogjaprov.go.id,health,provincial hospital,RS Jiwa Grhasia (Prov. DIY),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudtarakan.jakarta.go.id,health,provincial hospital,RSUD Tarakan Jakarta (Prov. DKI),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudkoja.jakarta.go.id,health,provincial hospital,RSUD Koja (Prov. DKI),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudbudhiasih.jakarta.go.id,health,provincial hospital,RSUD Budhi Asih (Prov. DKI),"hospital PPID 2023 report on domain + own title, 2026-12-09"
+rsudpasarminggu.jakarta.go.id,health,provincial hospital,RSUD Pasar Minggu (Prov. DKI),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudcengkareng.jakarta.go.id,health,provincial hospital,RSUD Cengkareng (Prov. DKI),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudpasarrebo.jakarta.go.id,health,provincial hospital,RSUD Pasar Rebo (Prov. DKI),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsdurensawit.jakarta.go.id,health,provincial hospital,RSKD Duren Sawit (Prov. DKI),"hospital recruitment PDF on domain + own title, 2026-12-09"
+rsudkramatjati.jakarta.go.id,health,provincial hospital,RSUD Kramat Jati (Prov. DKI),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudcempakaputih.jakarta.go.id,health,provincial hospital,RSUD Cempaka Putih (Prov. DKI),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudjoharbaru.jakarta.go.id,health,provincial hospital,RSUD Johar Baru (Prov. DKI),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudtanahabang.jakarta.go.id,health,provincial hospital,RSUD Tanah Abang (Prov. DKI),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudsawahbesar.jakarta.go.id,health,provincial hospital,RSUD Sawah Besar (Prov. DKI),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudcilincing.jakarta.go.id,health,provincial hospital,RSUD Cilincing (Prov. DKI),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudtanjungpriok.jakarta.go.id,health,provincial hospital,RSUD Tanjung Priok (Prov. DKI),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudpademangan.jakarta.go.id,health,provincial hospital,RSUD Pademangan (Prov. DKI),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudkebayoranbaru.jakarta.go.id,health,provincial hospital,RSUD Kebayoran Baru (Prov. DKI),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudkebayoranlama.jakarta.go.id,health,provincial hospital,RSUD Kebayoran Lama (Prov. DKI),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudmampangprapatan.jakarta.go.id,health,provincial hospital,RSUD Mampang Prapatan (Prov. DKI),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudjagakarsa.jakarta.go.id,health,provincial hospital,RSUD Jagakarsa (Prov. DKI),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudpesanggrahan.jakarta.go.id,health,provincial hospital,RSUD Pesanggrahan (Prov. DKI),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudtebet.jakarta.go.id,health,provincial hospital,RSUD Tebet (Prov. DKI),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudcipayung.jakarta.go.id,health,provincial hospital,RSUD Cipayung (Prov. DKI),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudciracas.jakarta.go.id,health,provincial hospital,RSUD Ciracas (Prov. DKI),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudkalideres.jakarta.go.id,health,provincial hospital,RSUD Kalideres (Prov. DKI),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudkepulauanseribu.jakarta.go.id,health,provincial hospital,RSUD Kepulauan Seribu (Prov. DKI),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudmatraman.jakarta.go.id,health,provincial hospital,RSUD Matraman (Prov. DKI),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsuddrsoedarso.kalbarprov.go.id,health,provincial hospital,RSUD dr. Soedarso (Prov. Kalimantan Barat),"hospital SK Standar Pelayanan 2024 on sippn.menpan.go.id + own title, 2026-12-09"
+rsjprov.kalbarprov.go.id,health,provincial hospital,RS Jiwa Provinsi Kalimantan Barat,"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsdorissylvanus.kalteng.go.id,health,provincial hospital,RSUD dr. Doris Sylvanus (Prov. Kalimantan Tengah),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsj-kalawaatei.kalteng.go.id,health,provincial hospital,RSJ Kalawa Atei (Prov. Kalimantan Tengah),"PPID Kalteng document (search snippet) + own title, 2026-12-09"
+rsulin.kalselprov.go.id,health,provincial hospital,RSUD Ulin Banjarmasin (Prov. Kalimantan Selatan),"hospital letterhead/news PDFs hosted on domain, 2026-12-09"
+rsjsambanglihum.kalselprov.go.id,health,provincial hospital,RSJ Sambang Lihum (Prov. Kalimantan Selatan),"hospital LAKIP 2023 hosted on domain, 2026-12-09"
+rsudaws.co.id,health,provincial hospital,RSUD Abdoel Wahab Sjahranie (Prov. Kalimantan Timur),"hospital 2026 recruitment notice + Kaltim PPID document + own title, 2026-12-09"
+rsudkanujoso.kaltimprov.go.id,health,provincial hospital,RSUD dr. Kanujoso Djatiwibowo (Prov. Kalimantan Timur),"hospital Renstra on domain + own title, 2026-12-09"
+rsjdahm.kaltimprov.go.id,health,provincial hospital,RSJD Atma Husada Mahakam (Prov. Kalimantan Timur),"hospital SPP documents on domain + own title, 2026-12-09"
+rsudainun.gorontaloprov.go.id,health,provincial hospital,RSUD dr. Hasri Ainun Habibie (Prov. Gorontalo),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudundata.sultengprov.go.id,health,provincial hospital,RSUD Undata (Prov. Sulawesi Tengah),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsmadani.sultengprov.go.id,health,provincial hospital,RSUD Madani Palu (Prov. Sulawesi Tengah),"hospital IKU 2025 PDF names the domain, 2026-12-09"
+rsud.sulbarprov.go.id,health,provincial hospital,RSUD Provinsi Sulawesi Barat,"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rskddadi.sulselprov.go.id,health,provincial hospital,RSKD Dadi Provinsi Sulawesi Selatan,"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsjiwa.baliprov.go.id,health,provincial hospital,RSJ Provinsi Bali,"hospital LAI 2024 report on domain + own title, 2026-12-09"
+rsbm.baliprov.go.id,health,provincial hospital,RSUD Bali Mandara (Prov. Bali),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsmatabalimandara.baliprov.go.id,health,provincial hospital,RS Mata Bali Mandara (Prov. Bali),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.ntbprov.go.id,health,provincial hospital,RSUD Provinsi Nusa Tenggara Barat,"RSUD NTB PPID profile 2024 + own title, 2026-12-09"
+rsmanambai.ntbprov.go.id,health,provincial hospital,RS H.L. Manambai Abdulkadir (Prov. NTB),"own title; ownership per Pergub NTB 21/2024, 2026-12-09"
+rsmutiarasukma.ntbprov.go.id,health,provincial hospital,RSJ Mutiara Sukma (Prov. NTB),"PPID RSJMS 2024 report hosted on domain, 2026-12-09"
+rsudwzjohanes.nttprov.go.id,health,provincial hospital,RSUD Prof. Dr. W.Z. Johannes Kupang (Prov. NTT),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudhaulussy.malukuprov.go.id,health,provincial hospital,RSUD dr. M. Haulussy Ambon (Prov. Maluku),"[probe+title] provincial subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud-jayapura.papua.go.id,health,provincial hospital,RSUD Jayapura (Prov. Papua),"hospital document on domain; Pergub Papua 35/2024; own title, 2026-12-09"
+blud-rsud-abepura.papua.go.id,health,provincial hospital,RSUD Abepura (Prov. Papua),"hospital 2026 performance report on domain; Pergub Papua 36/2024, 2026-12-09"
+rsudrtnotopuro.sidoarjokab.go.id,health,regional public hospital,RSUD R.T. Notopuro Kabupaten Sidoarjo,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rs-soewandhi.surabaya.go.id,health,regional public hospital,RSUD dr. Mohamad Soewandhie Kota Surabaya,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudbdh.surabaya.go.id,health,regional public hospital,RSUD Bhakti Dharma Husada Kota Surabaya,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.bandung.go.id,health,regional public hospital,RSUD Kota Bandung,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.bekasikota.go.id,health,regional public hospital,RSUD dr. Chasbullah Abdulmadjid Kota Bekasi,"hospital PPID and CALK 2023/2024 PDFs hosted on domain, 2026-12-09"
+rsudtangerang.tangerangkab.go.id,health,regional public hospital,RSU Kabupaten Tangerang,linked from Pemkab Tangerang portal https://tangerangkab.go.id/ (2026-12-09)
+rsudbalaraja.tangerangkab.go.id,health,regional public hospital,RSUD Balaraja Kabupaten Tangerang,linked from Pemkab Tangerang portal https://tangerangkab.go.id/ (2026-12-09)
+rsudpakuhaji.tangerangkab.go.id,health,regional public hospital,RSUD Pakuhaji Kabupaten Tangerang,linked from Pemkab Tangerang portal https://tangerangkab.go.id/ (2026-12-09)
+rsudtigaraksa.tangerangkab.go.id,health,regional public hospital,RSUD Tigaraksa Kabupaten Tangerang,linked from Pemkab Tangerang portal https://tangerangkab.go.id/ (2026-12-09)
+rsudbenda.tangerangkota.go.id,health,regional public hospital,RSUD Benda Kota Tangerang,linked from Pemkot Tangerang portal https://www.tangerangkota.go.id/ (2026-12-09)
+rsudksa.depok.go.id,health,regional public hospital,RSUD Khidmat Sehat Afiat Kota Depok,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.semarangkota.go.id,health,regional public hospital,RSUD K.R.M.T. Wongsonegoro Kota Semarang,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudps.bantulkab.go.id,health,regional public hospital,RSUD Panembahan Senopati Kabupaten Bantul,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudwonosari.gunungkidulkab.go.id,health,regional public hospital,RSUD Wonosari Kabupaten Gunungkidul,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudkardinah.tegalkota.go.id,health,regional public hospital,RSUD Kardinah Kota Tegal,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudsoeselo.tegalkab.go.id,health,regional public hospital,RSUD dr. Soeselo Kabupaten Tegal,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudajibarang.banyumaskab.go.id,health,regional public hospital,RSUD Ajibarang Kabupaten Banyumas,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudwangaya.denpasarkota.go.id,health,regional public hospital,RSUD Wangaya Kota Denpasar,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudgambiran.kedirikota.go.id,health,regional public hospital,RSUD Gambiran Kota Kediri,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.kedirikab.go.id,health,regional public hospital,RSUD Kabupaten Kediri,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudibnusina.gresikkab.go.id,health,regional public hospital,RSUD Ibnu Sina Kabupaten Gresik,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud-soegiri.lamongankab.go.id,health,regional public hospital,RSUD Dr. Soegiri Kabupaten Lamongan,linked from Pemkab Lamongan portal https://lamongankab.go.id/ (2026-12-09)
+rsud-karangkembang.lamongankab.go.id,health,regional public hospital,RSUD Karang Kembang Kabupaten Lamongan,linked from Pemkab Lamongan portal https://lamongankab.go.id/ (2026-12-09)
+rsudsosodoro.bojonegorokab.go.id,health,regional public hospital,RSUD Dr. R. Sosodoro Djatikoesoemo Kabupaten Bojonegoro,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.bangkalankab.go.id,health,regional public hospital,RSUD Syamrabu Kabupaten Bangkalan,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudbangil.pasuruankab.go.id,health,regional public hospital,RSUD Bangil Kabupaten Pasuruan,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.pasuruankota.go.id,health,regional public hospital,RSUD dr. R. Soedarsono Kota Pasuruan,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudsoekandar.mojokertokab.go.id,health,regional public hospital,RSUD Prof. dr. Soekandar Kabupaten Mojokerto,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.madiunkota.go.id,health,regional public hospital,RSUD Kota Madiun,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.magetan.go.id,health,regional public hospital,RSUD dr. Sayidiman Kabupaten Magetan,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudharjono.ponorogo.go.id,health,regional public hospital,RSUD Dr. Harjono Kabupaten Ponorogo,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.nganjukkab.go.id,health,regional public hospital,RSUD Nganjuk,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.probolinggokota.go.id,health,regional public hospital,RSUD Mohamad Saleh Kota Probolinggo,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudngudiwaluyo.blitarkab.go.id,health,regional public hospital,RSUD Ngudi Waluyo Wlingi Kabupaten Blitar,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudtidar.magelangkota.go.id,health,regional public hospital,RSUD Tidar Kota Magelang,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudbendan.pekalongankota.go.id,health,regional public hospital,RSUD Bendan Kota Pekalongan,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudkraton.pekalongankab.go.id,health,regional public hospital,RSUD Kraton Kabupaten Pekalongan,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.sukoharjokab.go.id,health,regional public hospital,RSUD Ir. Soekarno Kabupaten Sukoharjo,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.karanganyarkab.go.id,health,regional public hospital,RSUD Kartini Kabupaten Karanganyar,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.salatiga.go.id,health,regional public hospital,RSUD Kota Salatiga,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.purworejokab.go.id,health,regional public hospital,RSUD dr. Tjitrowardojo Kabupaten Purworejo,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.banjarnegarakab.go.id,health,regional public hospital,RSUD Hj. Anna Lasmanah Kabupaten Banjarnegara,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.wonosobokab.go.id,health,regional public hospital,RSUD KRT Setjonegoro Kabupaten Wonosobo,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.temanggungkab.go.id,health,regional public hospital,RSUD Kabupaten Temanggung,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.brebeskab.go.id,health,regional public hospital,RSUD Brebes,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+www.rsud.grobogan.go.id,health,regional public hospital,RSUD Dr. R. Soedjati Soemodiardjo Kabupaten Grobogan,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.patikab.go.id,health,regional public hospital,RSUD RAA Soewondo Kabupaten Pati,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudprembun.kebumenkab.go.id,health,regional public hospital,RSUD Prembun Kabupaten Kebumen,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.bekasikab.go.id,health,regional public hospital,RSUD Kabupaten Bekasi,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.karawangkab.go.id,health,regional public hospital,RSUD Kabupaten Karawang,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.kotabogor.go.id,health,regional public hospital,RSUD Kota Bogor,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudciawi.bogorkab.go.id,health,regional public hospital,RSUD Dr. K.H. Idham Chalid (RSUD Ciawi) Kabupaten Bogor,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudbaktipajajaran.bogorkab.go.id,health,regional public hospital,RSUD Bakti Pajajaran Kabupaten Bogor,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudotista.bandungkab.go.id,health,regional public hospital,RSUD Oto Iskandar Di Nata Kabupaten Bandung,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudmajalaya.bandungkab.go.id,health,regional public hospital,RSUD Majalaya Kabupaten Bandung,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudcicalengka.bandungkab.go.id,health,regional public hospital,RSUD Cicalengka Kabupaten Bandung,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudsayang.cianjurkab.go.id,health,regional public hospital,RSUD Sayang Kabupaten Cianjur,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud45.kuningankab.go.id,health,regional public hospital,RSUD 45 Kuningan,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudarjawinangun.cirebonkab.go.id,health,regional public hospital,RSUD Arjawinangun Kabupaten Cirebon,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.indramayukab.go.id,health,regional public hospital,RSUD Indramayu,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.subang.go.id,health,regional public hospital,RSUD Subang,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.tasikmalayakota.go.id,health,regional public hospital,RSUD dr. Soekardjo Kota Tasikmalaya,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.banjarkota.go.id,health,regional public hospital,RSU Kota Banjar,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.serangkota.go.id,health,regional public hospital,RSUD Kota Serang,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.serangkab.go.id,health,regional public hospital,RSUD dr. Dradjat Prawiranegara Kabupaten Serang,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.cilegon.go.id,health,regional public hospital,RSUD Kota Cilegon,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.lebakkab.go.id,health,regional public hospital,RSUD dr. Adjidarmo Kabupaten Lebak,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.pandeglangkab.go.id,health,regional public hospital,RSUD Berkah Pandeglang,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.tabanankab.go.id,health,regional public hospital,RSUD Tabanan,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.bulelengkab.go.id,health,regional public hospital,RSUD Kabupaten Buleleng,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.klungkungkab.go.id,health,regional public hospital,RSUD Kabupaten Klungkung,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+www.rsud.banglikab.go.id,health,regional public hospital,RSU Kabupaten Bangli,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.karangasemkab.go.id,health,regional public hospital,RSUD Karangasem,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.mataramkota.go.id,health,regional public hospital,RSUD H. Moh. Ruslan Kota Mataram,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.lomboktengahkab.go.id,health,regional public hospital,RSUD Praya Kabupaten Lombok Tengah,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudsoedjono.lomboktimurkab.go.id,health,regional public hospital,RSUD dr. R. Soedjono Selong Kabupaten Lombok Timur,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.padang.go.id,health,regional public hospital,RSUD dr. Rasidin Kota Padang,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.bukittinggikota.go.id,health,regional public hospital,RSUD Kota Bukittinggi,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.padangpanjang.go.id,health,regional public hospital,RSUD Kota Padang Panjang,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.batam.go.id,health,regional public hospital,RSUD Embung Fatimah Kota Batam,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.tanjungpinangkota.go.id,health,regional public hospital,RSUD Kota Tanjungpinang,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.dumaikota.go.id,health,regional public hospital,RSUD Kota Dumai,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.pangkalpinangkota.go.id,health,regional public hospital,RSUD Depati Hamzah Kota Pangkalpinang,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.langsakota.go.id,health,regional public hospital,RSUD Langsa,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsudssma.pontianak.go.id,health,regional public hospital,RSUD Sultan Syarif Mohamad Alkadrie Kota Pontianak,linked from Pemkot Pontianak portal https://pontianak.go.id/ (2026-12-09)
+rsudpontura.pontianak.go.id,health,regional public hospital,UPT RSUD Pontianak Utara,linked from Pemkot Pontianak portal https://pontianak.go.id/ (2026-12-09)
+rsudss.banjarmasinkota.go.id,health,regional public hospital,RSUD Sultan Suriansyah Kota Banjarmasin,linked from Dinkes Kota Banjarmasin https://dinkes.banjarmasinkota.go.id/ (2026-12-09)
+rsud.balikpapan.go.id,health,regional public hospital,RSUD Beriman Balikpapan,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.bontangkota.go.id,health,regional public hospital,RSUD Taman Husada Kota Bontang,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.kendarikota.go.id,health,regional public hospital,RSUD Kota Kendari,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"
+rsud.mamujukab.go.id,health,regional public hospital,RSUD Kabupaten Mamuju,"[probe+title] regency/city subdomain located by probing; identity confirmed only by site's own title/body, 2026-12-09"

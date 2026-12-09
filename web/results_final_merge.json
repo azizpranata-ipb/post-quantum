@@ -1,0 +1,18 @@
+{
+  "main_results_sha256": "7e1faaf1cd775701b381180953737428540e24d15efb4b982d84e9edfe454e12",
+  "retry_results_sha256": "f719e4a8078dba47952c32b79fe2dd7ee678ca70b4739c11337fe951917b2b7a",
+  "output_sha256": "e50fb54bfcf76b1d3d58fb3e9ab79480cf88c48a079917bbc602dc2cc8a70bd1",
+  "rows": 3417,
+  "rows_retried": 124,
+  "rule_counts": {
+    "1: failed in main, ok in retry": 9,
+    "3: main row kept (retry not better)": 113,
+    "2: probe B failed in main, both probes completed in retry": 2
+  },
+  "final_status": {
+    "ok": 3306,
+    "tcp_fail": 21,
+    "tls_fail": 26,
+    "timeout": 64
+  }
+}

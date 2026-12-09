@@ -1,0 +1,6 @@
+2026-12-09T05:38:23Z 124 domains in domains.csv, 0 already in results.csv, 124 to scan
+2026-12-09T05:38:23Z DNS servers: local-router:53
+2026-12-09T05:38:24Z ASN dataset loaded: 459655 IPv4 and 119798 IPv6 ranges
+2026-12-09T05:38:24Z scan session start, 124 pending, seed 16378766058060066006
+2026-12-09T05:40:43Z scan session end, 124 rows written, interrupted=false
+2026-12-09T05:40:43Z Scan finished. 124 rows written to results.csv

@@ -1,0 +1,229 @@
+2026-12-08T17:21:44Z ERROR: cannot read domains.csv (open D:\burp\PQ-research\dist\domains.csv: The system cannot find the file specified.). Run option 1 first, or put a domains.csv next to the program
+2026-12-08T17:22:20Z [1/4] Tranco top-1M list
+2026-12-08T17:22:21Z   Latest Tranco list ID: 648YX
+2026-12-08T17:22:21Z   Downloading https://tranco-list.eu/top-1m.csv.zip ...
+2026-12-08T17:22:38Z   4750 domains ending in .id kept from Tranco
+2026-12-08T17:22:38Z [2/4] Seed files (seed_*.csv)
+2026-12-08T17:22:38Z   no seed_*.csv files found
+2026-12-08T17:22:38Z [3/4] Certificate Transparency via crt.sh
+2026-12-08T17:22:38Z   crt.sh query %.go.id (this can take several minutes) ...
+2026-12-08T17:23:41Z     %.go.id: complete, 10018 names received, 3078 unique kept so far
+2026-12-08T17:23:41Z   3078 unique names kept from CT
+2026-12-08T17:23:41Z   8 domains will be EXCLUDED from scanning (see discovery_metadata.json / pqscan_log.txt)
+2026-12-08T17:23:41Z     excluded: domain.mil.id (excluded suffix .mil.id)
+2026-12-08T17:23:41Z     excluded: mabesad.mil.id (excluded suffix .mil.id)
+2026-12-08T17:23:41Z     excluded: rekrutmen-tni.mil.id (excluded suffix .mil.id)
+2026-12-08T17:23:41Z     excluded: tni-ad.mil.id (excluded suffix .mil.id)
+2026-12-08T17:23:41Z     excluded: tni-au.mil.id (excluded suffix .mil.id)
+2026-12-08T17:23:41Z     excluded: tni.mil.id (excluded suffix .mil.id)
+2026-12-08T17:23:41Z     excluded: tniad.mil.id (excluded suffix .mil.id)
+2026-12-08T17:23:41Z     excluded: tnial.mil.id (excluded suffix .mil.id)
+2026-12-08T17:23:41Z [4/4] DNS check (A/AAAA) for 7751 domains
+2026-12-08T17:27:46Z   DNS check done: 3074 of 7751 resolve (domain or www.domain)
+2026-12-08T17:27:46Z Discovery was interrupted; domains.csv contains what was collected so far.
+2026-12-08T17:27:46Z domains.csv written: 7751 domains (map[ct:3078 tranco:4750] by source)
+2026-12-08T17:27:46Z Discovery finished in 5m26s. Review domains.csv (needs_review=yes rows) before scanning.
+2026-12-08T17:53:18Z 7751 domains in domains.csv, 0 already in results.csv, 7751 to scan
+2026-12-08T17:53:19Z DNS servers: 192.168.120.1:53, 118.98.44.100:53, 118.98.44.10:53
+2026-12-08T17:53:19Z Downloading IP-to-ASN dataset https://iptoasn.com/data/ip2asn-v4.tsv.gz (one time) ...
+2026-12-08T17:53:41Z Downloading IP-to-ASN dataset https://iptoasn.com/data/ip2asn-v6.tsv.gz (one time) ...
+2026-12-08T17:53:52Z ASN dataset loaded: 459655 IPv4 and 119798 IPv6 ranges
+2026-12-08T17:53:52Z scan session start, 7751 pending, seed 17998019984753796531
+2026-12-08T17:54:21Z scan session end, 143 rows written, interrupted=true
+2026-12-08T17:54:21Z Scan paused. 143 rows saved. Choose 'Scan domains' again and pick Resume to continue.
+2026-12-08T17:57:05Z Existing domains.csv backed up to domains_backup_20261208_175705.csv
+2026-12-08T17:57:05Z [1/4] Tranco top-1M list
+2026-12-08T17:57:08Z   Latest Tranco list ID: 648YX
+2026-12-08T17:57:08Z   Using cached tranco_648YX.csv.zip
+2026-12-08T17:57:17Z   4750 domains ending in .id kept from Tranco
+2026-12-08T17:57:17Z [2/4] Seed files (seed_*.csv)
+2026-12-08T17:57:17Z   seed_sector_ministries.csv: 12 rows, 0 problems
+2026-12-08T17:57:17Z [3/4] Certificate Transparency via crt.sh
+2026-12-08T17:57:17Z   crt.sh query %.go.id (this can take several minutes) ...
+2026-12-08T17:59:30Z     %.go.id: complete, 10019 names received, 3084 unique kept so far
+2026-12-08T17:59:31Z   3084 unique names kept from CT
+2026-12-08T17:59:31Z   9 domains will be EXCLUDED from scanning (see discovery_metadata.json / pqscan_log.txt)
+2026-12-08T17:59:31Z     excluded: bin.go.id (excluded domain bin.go.id (exclude_domains))
+2026-12-08T17:59:31Z     excluded: domain.mil.id (excluded suffix .mil.id)
+2026-12-08T17:59:31Z     excluded: mabesad.mil.id (excluded suffix .mil.id)
+2026-12-08T17:59:31Z     excluded: rekrutmen-tni.mil.id (excluded suffix .mil.id)
+2026-12-08T17:59:31Z     excluded: tni-ad.mil.id (excluded suffix .mil.id)
+2026-12-08T17:59:31Z     excluded: tni-au.mil.id (excluded suffix .mil.id)
+2026-12-08T17:59:31Z     excluded: tni.mil.id (excluded suffix .mil.id)
+2026-12-08T17:59:31Z     excluded: tniad.mil.id (excluded suffix .mil.id)
+2026-12-08T17:59:31Z     excluded: tnial.mil.id (excluded suffix .mil.id)
+2026-12-08T17:59:31Z [4/4] DNS check (A/AAAA) for 7758 domains
+2026-12-08T18:11:44Z   DNS check done: 7260 of 7758 resolve (domain or www.domain)
+2026-12-08T18:11:45Z domains.csv written: 7758 domains (map[ct:3084 seed:12 tranco:4750] by source)
+2026-12-08T18:11:45Z Discovery finished in 14m40s. Review domains.csv (needs_review=yes rows) before scanning.
+2026-12-08T18:28:34Z Old results.csv renamed to results_archived_20261208_182834.csv
+2026-12-08T18:28:34Z 4410 domains in domains.csv, 0 already in results.csv, 4410 to scan
+2026-12-08T18:28:34Z DNS servers: 192.168.120.1:53, 118.98.44.100:53, 118.98.44.10:53
+2026-12-08T18:28:34Z ASN dataset loaded: 459655 IPv4 and 119798 IPv6 ranges
+2026-12-08T18:28:34Z scan session start, 4410 pending, seed 1181299800851280033
+excluded tnial.mil.id: excluded suffix .mil.id; not contacted
+excluded rekrutmen-tni.mil.id: excluded suffix .mil.id; not contacted
+excluded domain.mil.id: excluded suffix .mil.id; not contacted
+excluded tni-au.mil.id: excluded suffix .mil.id; not contacted
+excluded tni.mil.id: excluded suffix .mil.id; not contacted
+excluded tniad.mil.id: excluded suffix .mil.id; not contacted
+excluded tni-ad.mil.id: excluded suffix .mil.id; not contacted
+excluded bin.go.id: excluded domain bin.go.id (exclude_domains); not contacted
+2026-12-08T18:39:22Z scan session end, 4410 rows written, interrupted=false
+2026-12-08T18:39:22Z Scan finished. 4410 rows written to results.csv
+2026-12-09T03:12:19Z Existing domains.csv backed up to domains_backup_20261209_031219.csv
+2026-12-09T03:12:19Z [1/4] Tranco top-1M list
+2026-12-09T03:12:19Z   Latest Tranco list ID: GQ5JK
+2026-12-09T03:12:19Z   Downloading https://tranco-list.eu/top-1m.csv.zip ...
+2026-12-09T03:12:22Z   4747 domains ending in .id kept from Tranco
+2026-12-09T03:12:22Z [2/4] Seed files (seed_*.csv)
+2026-12-09T03:12:22Z   seed_sector_ministries.csv: 12 rows, 0 problems
+2026-12-09T03:12:22Z [3/4] Certificate Transparency via crt.sh
+2026-12-09T03:12:22Z   crt.sh query %.go.id (this can take several minutes) ...
+2026-12-09T03:13:15Z     %.go.id: complete, 10020 names received, 3226 unique kept so far
+2026-12-09T03:13:15Z   3226 unique names kept from CT
+2026-12-09T03:13:15Z   9 domains will be EXCLUDED from scanning (see discovery_metadata.json / pqscan_log.txt)
+2026-12-09T03:13:15Z     excluded: bin.go.id (excluded domain bin.go.id (exclude_domains))
+2026-12-09T03:13:15Z     excluded: domain.mil.id (excluded suffix .mil.id)
+2026-12-09T03:13:15Z     excluded: mabesad.mil.id (excluded suffix .mil.id)
+2026-12-09T03:13:15Z     excluded: rekrutmen-tni.mil.id (excluded suffix .mil.id)
+2026-12-09T03:13:15Z     excluded: tni-ad.mil.id (excluded suffix .mil.id)
+2026-12-09T03:13:15Z     excluded: tni-au.mil.id (excluded suffix .mil.id)
+2026-12-09T03:13:15Z     excluded: tni.mil.id (excluded suffix .mil.id)
+2026-12-09T03:13:15Z     excluded: tniad.mil.id (excluded suffix .mil.id)
+2026-12-09T03:13:15Z     excluded: tnial.mil.id (excluded suffix .mil.id)
+2026-12-09T03:13:15Z [4/4] DNS check (A/AAAA) for 7899 domains
+2026-12-09T03:14:46Z   DNS check done: 7360 of 7899 resolve (domain or www.domain)
+2026-12-09T03:14:46Z domains.csv written: 7899 domains (map[ct:3226 seed:12 tranco:4747] by source)
+2026-12-09T03:14:46Z Discovery finished in 2m28s. Review domains.csv (needs_review=yes rows) before scanning.
+2026-12-09T03:15:53Z Existing domains.csv backed up to domains_backup_20261209_031553.csv
+2026-12-09T03:15:53Z [1/4] Tranco top-1M list
+2026-12-09T03:15:53Z   Latest Tranco list ID: GQ5JK
+2026-12-09T03:15:53Z   Using cached tranco_GQ5JK.csv.zip
+2026-12-09T03:15:54Z   4747 domains ending in .id kept from Tranco
+2026-12-09T03:15:54Z [2/4] Seed files (seed_*.csv)
+2026-12-09T03:15:54Z   seed_defense.csv: 32 rows, 0 problems
+2026-12-09T03:15:54Z   seed_energy.csv: 152 rows, 0 problems
+2026-12-09T03:15:54Z   seed_finance.csv: 335 rows, 0 problems
+2026-12-09T03:15:54Z   seed_food.csv: 84 rows, 0 problems
+2026-12-09T03:15:54Z   seed_health.csv: 303 rows, 0 problems
+2026-12-09T03:15:54Z   seed_ict.csv: 200 rows, 0 problems
+2026-12-09T03:15:54Z   seed_sector_ministries.csv: 12 rows, 0 problems
+2026-12-09T03:15:54Z   seed_transportation.csv: 111 rows, 0 problems
+2026-12-09T03:15:54Z [3/4] Certificate Transparency via crt.sh
+2026-12-09T03:15:54Z   crt.sh query %.go.id (this can take several minutes) ...
+2026-12-09T03:15:55Z     %.go.id: failed, 0 names received, 0 unique kept so far
+2026-12-09T03:15:55Z     splitting %.go.id into 451 narrower queries (budget 300)
+2026-12-09T03:16:15Z     %.acehbaratdayakab.go.id: complete, 16 names, 5 unique kept so far
+2026-12-09T03:17:04Z     %.acehprov.go.id: complete, 41 names, 13 unique kept so far
+2026-12-09T03:17:40Z     %.acehsingkilkab.go.id: complete, 13 names, 17 unique kept so far
+2026-12-09T03:17:46Z     crt.sh %.acehutara.go.id failed (HTTP 502); retrying in 30s
+2026-12-09T03:18:20Z     %.acehutara.go.id: complete, 41 names, 29 unique kept so far
+2026-12-09T03:18:25Z     %.agamkab.go.id: failed, 0 names, 30 unique kept so far
+2026-12-09T03:18:42Z     %.ahu.go.id: complete, 20 names, 32 unique kept so far
+2026-12-09T03:18:59Z     %.anri.go.id: complete, 8 names, 34 unique kept so far
+2026-12-09T03:19:05Z     %.arsip.go.id: complete, 3 names, 35 unique kept so far
+2026-12-09T03:19:47Z     %.atrbpn.go.id: complete, 16 names, 36 unique kept so far
+2026-12-09T03:19:52Z     crt.sh %.babelprov.go.id failed (HTTP 502); retrying in 30s
+2026-12-09T03:20:22Z     crt.sh %.babelprov.go.id failed (HTTP 502); retrying in 1m0s
+2026-12-09T03:22:02Z     %.babelprov.go.id: complete, 263 names, 107 unique kept so far
+2026-12-09T03:22:07Z     crt.sh %.badanpangan.go.id failed (HTTP 502); retrying in 30s
+2026-12-09T03:22:42Z     %.badanpangan.go.id: failed, 0 names, 108 unique kept so far
+2026-12-09T03:23:09Z     %.badungkab.go.id: complete, 64 names, 129 unique kept so far
+2026-12-09T03:23:32Z     %.balikpapan.go.id: complete, 29 names, 140 unique kept so far
+2026-12-09T03:23:58Z     %.baliprov.go.id: complete, 10 names, 144 unique kept so far
+2026-12-09T03:24:09Z     %.bandaacehkota.go.id: complete, 26 names, 149 unique kept so far
+2026-12-09T03:25:14Z     crt.sh %.bandarlampungkota.go.id failed (HTTP 502); retrying in 30s
+2026-12-09T03:25:47Z     %.bandarlampungkota.go.id: complete, 80 names, 195 unique kept so far
+2026-12-09T03:25:54Z     %.bandung.go.id: complete, 293 names, 285 unique kept so far
+2026-12-09T03:26:05Z     %.bandungbaratkab.go.id: complete, 19 names, 290 unique kept so far
+2026-12-09T03:26:18Z     %.bandungkab.go.id: complete, 16 names, 293 unique kept so far
+2026-12-09T03:26:45Z     %.bangka.go.id: complete, 140 names, 341 unique kept so far
+2026-12-09T03:26:59Z     %.bangkalankab.go.id: complete, 9 names, 344 unique kept so far
+2026-12-09T03:27:07Z     %.bangkatengahkab.go.id: complete, 0 names, 345 unique kept so far
+2026-12-09T03:27:14Z     %.banglikab.go.id: complete, 96 names, 372 unique kept so far
+2026-12-09T03:27:21Z     %.banjarbarukota.go.id: complete, 71 names, 396 unique kept so far
+2026-12-09T03:28:26Z     %.banjarkab.go.id: complete, 6 names, 399 unique kept so far
+2026-12-09T03:28:31Z     crt.sh %.banjarkota.go.id failed (HTTP 502); retrying in 30s
+2026-12-09T03:29:38Z     %.banjarkota.go.id: complete, 45 names, 409 unique kept so far
+2026-12-09T03:30:03Z     %.banjarmasinkota.go.id: complete, 282 names, 512 unique kept so far
+2026-12-09T03:30:12Z     %.banjarnegarakab.go.id: complete, 14 names, 516 unique kept so far
+2026-12-09T03:30:27Z     %.bantenprov.go.id: complete, 16 names, 521 unique kept so far
+2026-12-09T03:30:42Z     %.bantulkab.go.id: complete, 21 names, 529 unique kept so far
+2026-12-09T03:31:11Z     %.banyuasinkab.go.id: complete, 2 names, 531 unique kept so far
+2026-12-09T03:31:24Z     %.banyumaskab.go.id: complete, 80 names, 583 unique kept so far
+2026-12-09T03:31:29Z     crt.sh %.banyuwangikab.go.id failed (HTTP 502); retrying in 30s
+2026-12-09T03:32:11Z     crt.sh %.banyuwangikab.go.id failed (HTTP 502); retrying in 1m0s
+2026-12-09T03:33:27Z     %.banyuwangikab.go.id: complete, 15 names, 585 unique kept so far
+2026-12-09T03:33:44Z     crt.sh %.bapeten.go.id failed (HTTP 502); retrying in 30s
+2026-12-09T03:34:15Z     crt.sh %.bapeten.go.id failed (HTTP 502); retrying in 1m0s
+2026-12-09T03:35:20Z     %.bapeten.go.id: complete, 0 names, 586 unique kept so far
+2026-12-09T03:36:10Z     %.bappenas.go.id: complete, 17 names, 590 unique kept so far
+2026-12-09T03:36:15Z     crt.sh %.baritotimurkab.go.id failed (HTTP 502); retrying in 30s
+2026-12-09T03:37:04Z     %.baritotimurkab.go.id: complete, 108 names, 630 unique kept so far
+2026-12-09T03:37:36Z     %.baritoutarakab.go.id: complete, 78 names, 647 unique kept so far
+2026-12-09T03:37:41Z     %.barrukab.go.id: complete, 12 names, 650 unique kept so far
+2026-12-09T03:37:47Z     %.basarnas.go.id: complete, 6 names, 651 unique kept so far
+2026-12-09T03:37:52Z     %.batam.go.id: complete, 26 names, 656 unique kept so far
+2026-12-09T03:38:06Z     %.batamkota.go.id: complete, 10 names, 659 unique kept so far
+2026-12-09T03:38:23Z     crt.sh %.batangkab.go.id failed (HTTP 502); retrying in 30s
+2026-12-09T03:38:31Z     %.batangkab.go.id: skipped, 0 names, 660 unique kept so far
+2026-12-09T03:38:31Z   660 unique names kept from CT
+2026-12-09T03:38:31Z   8 domains will be EXCLUDED from scanning (see discovery_metadata.json / pqscan_log.txt)
+2026-12-09T03:38:31Z     excluded: domain.mil.id (excluded suffix .mil.id)
+2026-12-09T03:38:31Z     excluded: mabesad.mil.id (excluded suffix .mil.id)
+2026-12-09T03:38:31Z     excluded: rekrutmen-tni.mil.id (excluded suffix .mil.id)
+2026-12-09T03:38:31Z     excluded: tni-ad.mil.id (excluded suffix .mil.id)
+2026-12-09T03:38:31Z     excluded: tni-au.mil.id (excluded suffix .mil.id)
+2026-12-09T03:38:31Z     excluded: tni.mil.id (excluded suffix .mil.id)
+2026-12-09T03:38:31Z     excluded: tniad.mil.id (excluded suffix .mil.id)
+2026-12-09T03:38:31Z     excluded: tnial.mil.id (excluded suffix .mil.id)
+2026-12-09T03:38:31Z [4/4] DNS check: skipped
+2026-12-09T03:38:31Z Discovery was interrupted; domains.csv contains what was collected so far.
+2026-12-09T03:38:31Z domains.csv written: 6335 domains (map[ct:660 seed:1229 tranco:4747] by source)
+2026-12-09T03:38:31Z Discovery finished in 22m38s. Review domains.csv (needs_review=yes rows) before scanning.
+2026-12-09T04:06:54Z Existing domains.csv backed up to domains_backup_20261209_040654.csv
+2026-12-09T04:06:54Z [1/4] Tranco top-1M list
+2026-12-09T04:06:54Z   Latest Tranco list ID: GQ5JK
+2026-12-09T04:06:54Z   Using cached tranco_GQ5JK.csv.zip
+2026-12-09T04:06:55Z   4747 domains ending in .id kept from Tranco
+2026-12-09T04:06:55Z [2/4] Seed files (seed_*.csv)
+2026-12-09T04:06:55Z   seed_defense.csv: 32 rows, 0 problems
+2026-12-09T04:06:55Z   seed_energy.csv: 152 rows, 0 problems
+2026-12-09T04:06:55Z   seed_finance.csv: 335 rows, 0 problems
+2026-12-09T04:06:55Z   seed_food.csv: 84 rows, 0 problems
+2026-12-09T04:06:55Z   seed_health.csv: 303 rows, 0 problems
+2026-12-09T04:06:55Z   seed_ict.csv: 200 rows, 0 problems
+2026-12-09T04:06:55Z   seed_sector_ministries.csv: 12 rows, 0 problems
+2026-12-09T04:06:55Z   seed_transportation.csv: 111 rows, 0 problems
+2026-12-09T04:06:55Z   seed_transportation_ota.csv: 9 rows, 0 problems
+2026-12-09T04:06:55Z [3/4] Certificate Transparency via crt.sh
+2026-12-09T04:06:55Z   crt.sh query %.go.id (this can take several minutes) ...
+2026-12-09T04:07:56Z     %.go.id: complete, 10020 names received, 3239 unique kept so far
+2026-12-09T04:08:01Z   crt.sh query %.ponpes.id (this can take several minutes) ...
+2026-12-09T04:08:01Z     crt.sh %.ponpes.id failed (HTTP 502); retrying in 30s
+2026-12-09T04:08:31Z     crt.sh %.ponpes.id failed (HTTP 502); retrying in 1m0s
+2026-12-09T04:09:41Z     %.ponpes.id: complete, 5100 names received, 4315 unique kept so far
+2026-12-09T04:09:41Z   4315 unique names kept from CT
+2026-12-09T04:09:41Z   9 domains will be EXCLUDED from scanning (see discovery_metadata.json / pqscan_log.txt)
+2026-12-09T04:09:41Z     excluded: bin.go.id (excluded domain bin.go.id (exclude_domains))
+2026-12-09T04:09:41Z     excluded: domain.mil.id (excluded suffix .mil.id)
+2026-12-09T04:09:41Z     excluded: mabesad.mil.id (excluded suffix .mil.id)
+2026-12-09T04:09:41Z     excluded: rekrutmen-tni.mil.id (excluded suffix .mil.id)
+2026-12-09T04:09:41Z     excluded: tni-ad.mil.id (excluded suffix .mil.id)
+2026-12-09T04:09:41Z     excluded: tni-au.mil.id (excluded suffix .mil.id)
+2026-12-09T04:09:41Z     excluded: tni.mil.id (excluded suffix .mil.id)
+2026-12-09T04:09:41Z     excluded: tniad.mil.id (excluded suffix .mil.id)
+2026-12-09T04:09:41Z     excluded: tnial.mil.id (excluded suffix .mil.id)
+2026-12-09T04:09:41Z [4/4] DNS check (A/AAAA) for 9954 domains
+2026-12-09T04:11:52Z   DNS check done: 9309 of 9954 resolve (domain or www.domain)
+2026-12-09T04:11:53Z domains.csv written: 9954 domains (map[ct:4315 seed:1238 tranco:4747] by source)
+2026-12-09T04:11:53Z Discovery finished in 4m59s. Review domains.csv (needs_review=yes rows) before scanning.
+2026-12-09T05:09:35Z Old results.csv renamed to results_archived_20261209_050935.csv
+2026-12-09T05:09:35Z 3417 domains in domains.csv, 0 already in results.csv, 3417 to scan
+2026-12-09T05:09:35Z DNS servers: local-router:53
+2026-12-09T05:09:35Z ASN dataset loaded: 459655 IPv4 and 119798 IPv6 ranges
+2026-12-09T05:09:35Z scan session start, 3417 pending, seed 9805901249408096396
+2026-12-09T05:16:25Z scan session end, 3417 rows written, interrupted=false
+2026-12-09T05:16:25Z Scan finished. 3417 rows written to results.csv
+2026-12-09T05:33:16Z Self test: 3 of 12 checks did not match. Reference hosts sometimes change; see README 'Self test'.

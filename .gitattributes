@@ -1,0 +1,2 @@
+# Store every file byte-for-byte (data files are verified by SHA-256)
+* -text
